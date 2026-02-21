@@ -1,0 +1,1481 @@
+EmpID,Age,AgeGroup,Department,JobRole,SalarySlab,Attrition,leave_probability,risk_segment
+RM297,18,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.8405018539247897,High
+RM302,18,18-25,Sales,Sales Representative,Upto 5k,0,0.337200912836892,High
+RM458,18,18-25,Sales,Sales Representative,Upto 5k,1,0.8058511292871084,High
+RM728,18,18-25,Research & Development,Research Scientist,Upto 5k,0,0.2757880235023385,High
+RM829,18,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.7972494460667022,High
+RM973,18,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.1449797629196606,High
+RM1154,18,18-25,Sales,Sales Representative,Upto 5k,1,0.8549483378256962,High
+RM1312,18,18-25,Research & Development,Research Scientist,Upto 5k,0,0.18917694320724288,High
+RM128,19,18-25,Sales,Sales Representative,Upto 5k,1,0.9457142857142857,High
+RM150,19,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.21516814403540022,High
+RM172,19,18-25,Sales,Sales Representative,Upto 5k,1,0.6852328227328228,High
+RM178,19,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.8164959568733154,High
+RM423,19,18-25,Human Resources,Human Resources,Upto 5k,1,0.8778213453213455,High
+RM689,19,18-25,Sales,Sales Representative,Upto 5k,1,0.956615004492363,High
+RM854,19,18-25,Research & Development,Research Scientist,Upto 5k,0,0.24207926240878588,High
+RM893,19,18-25,Research & Development,Research Scientist,Upto 5k,1,0.89125786163522,High
+RM910,19,18-25,Research & Development,Research Scientist,Upto 5k,0,0.25275784437878146,High
+RM103,20,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.8082847767490918,High
+RM488,20,18-25,Research & Development,Research Scientist,Upto 5k,0,0.20418765006175832,High
+RM514,20,18-25,Research & Development,Research Scientist,Upto 5k,1,0.7193887967597338,High
+RM663,20,18-25,Sales,Sales Representative,Upto 5k,1,0.6824386654228454,High
+RM690,20,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.8155080893768273,High
+RM732,20,18-25,Research & Development,Research Scientist,Upto 5k,1,0.8658275659320808,High
+RM777,20,18-25,Sales,Sales Representative,Upto 5k,1,0.7151723566986843,High
+RM857,20,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.13159881070519433,High
+RM877,20,18-25,Sales,Sales Representative,Upto 5k,0,0.20393432333880138,High
+RM1179,20,18-25,Sales,Sales Representative,Upto 5k,0,0.176056325151284,High
+RM1198,20,18-25,Sales,Sales Representative,Upto 5k,0,0.2005491566265637,High
+RM024,21,18-25,Research & Development,Research Scientist,Upto 5k,0,0.17946789294513002,High
+RM275,21,18-25,Research & Development,Research Scientist,Upto 5k,0,0.10550136493492653,Medium
+RM358,21,18-25,Sales,Sales Representative,Upto 5k,1,0.8032956823877879,High
+RM363,21,18-25,Sales,Sales Representative,Upto 5k,0,0.11750544292083553,Medium
+RM371,21,18-25,Sales,Sales Representative,Upto 5k,1,0.788961013846993,High
+RM497,21,18-25,Sales,Sales Representative,Upto 5k,0,0.07589077782895698,Medium
+RM664,21,18-25,Research & Development,Research Scientist,Upto 5k,1,0.7238125545268695,High
+RM778,21,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.8558685205914565,High
+RM816,21,18-25,Research & Development,Research Scientist,Upto 5k,0,0.2155530303030303,High
+RM916,21,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.6634834175723247,High
+RM1153,21,18-25,Research & Development,Research Scientist,Upto 5k,0,0.10313458112690556,Medium
+RM1272,21,18-25,Sales,Sales Representative,Upto 5k,1,0.8111871545645131,High
+RM1437,21,18-25,Sales,Sales Representative,Upto 5k,0,0.23806493506493503,High
+RM018,22,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.2458651331545167,High
+RM110,22,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.23985312572038192,High
+RM129,22,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.046778128439520825,Medium
+RM161,22,18-25,Research & Development,Research Scientist,Upto 5k,0,0.06757789102541396,Medium
+RM207,22,18-25,Research & Development,Research Scientist,Upto 5k,0,0.18169800075914616,High
+RM384,22,18-25,Research & Development,Research Scientist,Upto 5k,0,0.08903914919427747,Medium
+RM444,22,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.5662225222356994,High
+RM499,22,18-25,Research & Development,Research Scientist,Upto 5k,0,0.10492938058127997,Medium
+RM631,22,18-25,Research & Development,Manufacturing Director,Upto 5k,0,0.10897313399995168,Medium
+RM667,22,18-25,Research & Development,Manufacturing Director,Upto 5k,1,0.6128789765949809,High
+RM735,22,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.089850698166222,Medium
+RM861,22,18-25,Research & Development,Research Scientist,Upto 5k,1,0.8117256493506494,High
+RM1138,22,18-25,Research & Development,Research Scientist,Upto 5k,0,0.25801330727544347,High
+RM1274,22,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.7826389975283125,High
+RM1340,22,18-25,Research & Development,Research Scientist,Upto 5k,1,0.9342447596263387,High
+RM1424,22,18-25,Research & Development,Research Scientist,Upto 5k,0,0.0771448426277457,Medium
+RM087,23,18-25,Sales,Sales Representative,Upto 5k,0,0.11817695318416355,Medium
+RM346,23,18-25,Research & Development,Research Scientist,Upto 5k,0,0.038060074259458246,Low
+RM517,23,18-25,Research & Development,Research Scientist,Upto 5k,0,0.10211525418440087,Medium
+RM551,23,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.07762439311024434,Medium
+RM566,23,18-25,Research & Development,Research Scientist,Upto 5k,0,0.11112868349179854,Medium
+RM586,23,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.889469696969697,High
+RM911,23,18-25,Research & Development,Research Scientist,Upto 5k,0,0.09560464471133598,Medium
+RM1083,23,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.08025013684995369,Medium
+RM1128,23,18-25,Research & Development,Research Scientist,Upto 5k,0,0.0334689676267477,Low
+RM1202,23,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.590822200880502,High
+RM1214,23,18-25,Sales,Sales Representative,Upto 5k,1,0.7354746107013027,High
+RM1239,23,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.10012771900142015,Medium
+RM1409,23,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.046224306647963155,Medium
+RM1439,23,18-25,Sales,Sales Representative,Upto 5k,1,0.7714393939393939,High
+RM021,24,18-25,Research & Development,Manufacturing Director,Upto 5k,0,0.036424814946308,Low
+RM035,24,18-25,Research & Development,Research Scientist,Upto 5k,1,0.8154631561751722,High
+RM097,24,18-25,Sales,Sales Executive,Upto 5k,0,0.0795651926511893,Medium
+RM114,24,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.03797388351371531,Low
+RM381,24,18-25,Sales,Sales Executive,Upto 5k,0,0.045706870848869145,Medium
+RM415,24,18-25,Sales,Sales Representative,Upto 5k,1,0.6527054765627617,High
+RM471,24,18-25,Sales,Sales Representative,Upto 5k,0,0.08070521418690445,Medium
+RM475,24,18-25,Research & Development,Research Scientist,Upto 5k,0,0.15142537136926065,High
+RM477,24,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.20089239755678112,High
+RM480,24,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.5845255341309378,High
+RM526,24,18-25,Sales,Sales Executive,Upto 5k,1,0.5784835273418846,High
+RM587,24,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.12876238356492503,High
+RM641,24,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.041636057992375616,Medium
+RM725,24,18-25,Research & Development,Manufacturing Director,Upto 5k,0,0.028940936307124233,Low
+RM842,24,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.12511349406636285,Medium
+RM872,24,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.7113333333333334,High
+RM1026,24,18-25,Sales,Sales Executive,Upto 5k,0,0.10187291471171502,Medium
+RM1061,24,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.8533420529070938,High
+RM1062,24,18-25,Sales,Sales Representative,Upto 5k,0,0.20098330664769024,High
+RM1098,24,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.20305058648987298,High
+RM1169,24,18-25,Research & Development,Research Scientist,Upto 5k,0,0.2797756727322813,High
+RM1218,24,18-25,Research & Development,Research Scientist,Upto 5k,0,0.04402845869519264,Medium
+RM1223,24,18-25,Human Resources,Human Resources,Upto 5k,1,0.822469696969697,High
+RM1231,24,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.08256023946438401,Medium
+RM1246,24,18-25,Human Resources,Human Resources,Upto 5k,0,0.08937311140250198,Medium
+RM1408,24,18-25,Research & Development,Healthcare Representative,Upto 5k,0,0.03457637034654258,Low
+RM108,25,18-25,Sales,Sales Executive,5k-10k,1,0.6570614498055258,High
+RM109,25,18-25,Research & Development,Research Scientist,Upto 5k,0,0.08501371318848935,Medium
+RM139,25,18-25,Sales,Sales Executive,5k-10k,0,0.10401761848124186,Medium
+RM256,25,18-25,Research & Development,Manufacturing Director,Upto 5k,0,0.020524318388178395,Low
+RM268,25,18-25,Research & Development,Healthcare Representative,Upto 5k,0,0.04242531658302975,Medium
+RM398,25,18-25,Sales,Sales Executive,Upto 5k,0,0.08336344667721399,Medium
+RM406,25,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.46563952017620314,High
+RM479,25,18-25,Sales,Sales Representative,Upto 5k,0,0.10165604101916614,Medium
+RM518,25,18-25,Sales,Sales Executive,Upto 5k,0,0.046437420785370456,Medium
+RM564,25,18-25,Sales,Sales Executive,5k-10k,0,0.11270612023484293,Medium
+RM619,25,18-25,Research & Development,Research Scientist,Upto 5k,0,0.16695235669169833,High
+RM635,25,18-25,Sales,Sales Executive,Upto 5k,0,0.11034672997699023,Medium
+RM639,25,18-25,Sales,Sales Executive,Upto 5k,0,0.07947811810128376,Medium
+RM684,25,18-25,Sales,Sales Representative,Upto 5k,1,0.8491904761904762,High
+RM797,25,18-25,Research & Development,Laboratory Technician,Upto 5k,1,0.5651512875013587,High
+RM886,25,18-25,Sales,Sales Executive,Upto 5k,0,0.06656639877426221,Medium
+RM912,25,18-25,Sales,Sales Representative,Upto 5k,1,0.946,High
+RM935,25,18-25,Research & Development,Research Scientist,Upto 5k,0,0.13196552705413067,High
+RM966,25,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.059410456705576424,Medium
+RM994,25,18-25,Sales,Sales Executive,5k-10k,0,0.09590903984635216,Medium
+RM1004,25,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.06830162731649894,Medium
+RM1022,25,18-25,Sales,Sales Representative,Upto 5k,1,0.578933026903591,High
+RM1175,25,18-25,Research & Development,Manufacturing Director,5k-10k,0,0.04431981643440688,Medium
+RM1412,25,18-25,Human Resources,Human Resources,Upto 5k,0,0.10006426223185404,Medium
+RM1414,25,18-25,Research & Development,Laboratory Technician,Upto 5k,0,0.17229766472042155,High
+RM1434,25,18-25,Sales,Sales Executive,Upto 5k,0,0.042657425388012,Medium
+RM043,26,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.8111343690135456,High
+RM055,26,26-35,Sales,Sales Executive,Upto 5k,0,0.15351538416225127,High
+RM126,26,26-35,Research & Development,Research Scientist,Upto 5k,0,0.08851596749494302,Medium
+RM135,26,26-35,Human Resources,Human Resources,Upto 5k,0,0.05283624113506251,Medium
+RM279,26,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.06581409383000443,Medium
+RM285,26,26-35,Research & Development,Healthcare Representative,Upto 5k,0,0.07807510094834759,Medium
+RM289,26,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.6054159980274014,High
+RM294,26,26-35,Sales,Sales Executive,5k-10k,1,0.6073575576021454,High
+RM356,26,26-35,Sales,Sales Executive,5k-10k,0,0.024521420776373357,Low
+RM383,26,26-35,Research & Development,Research Scientist,Upto 5k,1,0.4702484633314093,High
+RM419,26,26-35,Research & Development,Research Scientist,Upto 5k,0,0.07143982275543462,Medium
+RM454,26,26-35,Human Resources,Human Resources,Upto 5k,1,0.7311312085763462,High
+RM461,26,26-35,Sales,Sales Executive,Upto 5k,0,0.19043514140387516,High
+RM464,26,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.9095238095238095,High
+RM476,26,26-35,Sales,Sales Executive,5k-10k,0,0.023811671439621315,Low
+RM506,26,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.12197883189593696,Medium
+RM572,26,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.1606064373824205,High
+RM574,26,26-35,Sales,Sales Executive,5k-10k,1,0.5277147938963394,High
+RM615,26,26-35,Research & Development,Research Scientist,Upto 5k,1,0.6577590739984598,High
+RM686,26,26-35,Sales,Sales Executive,Upto 5k,0,0.10156076619464467,Medium
+RM734,26,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.03774778151768214,Low
+RM749,26,26-35,Sales,Sales Executive,Upto 5k,1,0.7547324107522801,High
+RM763,26,26-35,Research & Development,Research Scientist,Upto 5k,1,0.8120606931697678,High
+RM770,26,26-35,Research & Development,Research Scientist,Upto 5k,0,0.0442683855495914,Medium
+RM782,26,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.06812367242543454,Medium
+RM798,26,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.7405532564228602,High
+RM844,26,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.021547832130677128,Low
+RM913,26,26-35,Research & Development,Research Scientist,Upto 5k,0,0.226153237247237,High
+RM999,26,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09193818246137696,Medium
+RM1005,26,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.09004759066413742,Medium
+RM1119,26,26-35,Research & Development,Research Scientist,Upto 5k,0,0.14709020682626098,High
+RM1207,26,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.03466059859128252,Low
+RM1225,26,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.0690055029548658,Medium
+RM1298,26,26-35,Human Resources,Human Resources,Upto 5k,1,0.6393173389991142,High
+RM1310,26,26-35,Sales,Sales Executive,Upto 5k,0,0.046819262625189435,Medium
+RM1350,26,26-35,Research & Development,Research Scientist,Upto 5k,0,0.19956788639014808,High
+RM1362,26,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.025598264866553838,Low
+RM1387,26,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.13123748400948618,High
+RM1465,26,26-35,Sales,Sales Representative,Upto 5k,0,0.0946852779750195,Medium
+RM1465,26,26-35,Sales,Sales Representative,Upto 5k,0,0.07467831557167871,Medium
+RM005,27,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.1371937259478424,High
+RM042,27,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.21895604235867552,High
+RM044,27,26-35,Sales,Sales Executive,5k-10k,0,0.06278108486533492,Medium
+RM162,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.14122212994719693,High
+RM165,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.14559748169723996,High
+RM171,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.1536491137852107,High
+RM192,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.05296616656916831,Medium
+RM201,27,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.08212454686581411,Medium
+RM213,27,26-35,Sales,Sales Executive,5k-10k,0,0.0936418072920519,Medium
+RM319,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.2605888113199052,High
+RM321,27,26-35,Sales,Sales Executive,Upto 5k,0,0.14808423146478147,High
+RM332,27,26-35,Sales,Sales Executive,5k-10k,0,0.06765484315026553,Medium
+RM340,27,26-35,Sales,Sales Executive,5k-10k,0,0.0244912829463581,Low
+RM374,27,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.07157474203398738,Medium
+RM486,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.03648419609859953,Low
+RM496,27,26-35,Sales,Sales Representative,Upto 5k,1,0.47275124988234735,High
+RM513,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.16498109768865618,High
+RM522,27,26-35,Sales,Sales Executive,Upto 5k,0,0.03514216854778325,Low
+RM531,27,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.04913787072467935,Medium
+RM538,27,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.0562927588959022,Medium
+RM555,27,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.09217330498685779,Medium
+RM577,27,26-35,Sales,Sales Executive,Upto 5k,0,0.0682834697558186,Medium
+RM611,27,26-35,Research & Development,Research Director,10k-15k,0,0.05505940324023146,Medium
+RM616,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.17359518028130297,High
+RM671,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.17726673683441913,High
+RM718,27,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.09015012477274217,Medium
+RM740,27,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.020492420860760006,Low
+RM787,27,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.10734050365406954,Medium
+RM834,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.06618742326858418,Medium
+RM890,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.19702867079452793,High
+RM903,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.06100320837606032,Medium
+RM971,27,26-35,Sales,Sales Representative,Upto 5k,0,0.12382953388804455,Medium
+RM975,27,26-35,Sales,Sales Executive,5k-10k,0,0.11290090371296996,Medium
+RM997,27,26-35,Sales,Sales Executive,5k-10k,0,0.10668805005581734,Medium
+RM998,27,26-35,Research & Development,Research Scientist,Upto 5k,1,0.7081684415348412,High
+RM1018,27,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.09775028678659052,Medium
+RM1150,27,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.05777015720438936,Medium
+RM1170,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.08740726150704763,Medium
+RM1171,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.1070264069613576,Medium
+RM1249,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.061863657020530864,Medium
+RM1318,27,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.1707183923633032,High
+RM1329,27,26-35,Sales,Sales Representative,Upto 5k,0,0.07441510548415951,Medium
+RM1335,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.05088123184633955,Medium
+RM1351,27,26-35,Sales,Sales Executive,5k-10k,0,0.07913949831419097,Medium
+RM1368,27,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09055101424852272,Medium
+RM1380,27,26-35,Human Resources,Human Resources,Upto 5k,1,0.8151135672015544,High
+RM1394,27,26-35,Sales,Sales Executive,Upto 5k,0,0.06394270662728258,Medium
+RM1468,27,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.037779384916203036,Low
+RM1468,27,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.037779384916203036,Low
+RM015,28,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.8376761296862796,High
+RM052,28,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.6129018475119843,High
+RM098,28,26-35,Sales,Sales Executive,Upto 5k,0,0.07637597601108319,Medium
+RM163,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.07995987947344906,Medium
+RM265,28,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.7556946420947025,High
+RM273,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.04086332125222757,Medium
+RM290,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.06035550647074052,Medium
+RM303,28,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.07299335852928096,Medium
+RM324,28,26-35,Research & Development,Research Scientist,Upto 5k,1,0.7444069734747947,High
+RM375,28,26-35,Sales,Sales Executive,5k-10k,0,0.07644846322247957,Medium
+RM405,28,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.029036871693595395,Low
+RM541,28,26-35,Research & Development,Research Scientist,Upto 5k,1,0.7815155383527198,High
+RM599,28,26-35,Research & Development,Research Scientist,Upto 5k,1,0.41722772772481803,High
+RM613,28,26-35,Sales,Sales Executive,Upto 5k,0,0.1494443216574746,High
+RM630,28,26-35,Human Resources,Human Resources,Upto 5k,0,0.03702501438485671,Low
+RM660,28,26-35,Sales,Sales Executive,Upto 5k,0,0.061410350725075835,Medium
+RM669,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.10435238655486,Medium
+RM765,28,26-35,Sales,Sales Representative,Upto 5k,0,0.17789043268735638,High
+RM781,28,26-35,Research & Development,Healthcare Representative,5k-10k,1,0.4263667858191048,High
+RM789,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.02738567604188833,Low
+RM794,28,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.08160134574185303,Medium
+RM801,28,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.716958983861617,High
+RM810,28,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.0323745854189714,Low
+RM820,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09813886224315178,Medium
+RM828,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.17831811445718204,High
+RM843,28,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.7681057845090967,High
+RM869,28,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.050996543818065836,Medium
+RM922,28,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.17107963103297308,High
+RM930,28,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.17630335451265958,High
+RM934,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.16498029673729492,High
+RM945,28,26-35,Research & Development,Laboratory Technician,5k-10k,0,0.06454153384184401,Medium
+RM985,28,26-35,Sales,Sales Executive,Upto 5k,0,0.04162200916477234,Medium
+RM1042,28,26-35,Sales,Sales Executive,5k-10k,0,0.06935015837203777,Medium
+RM1057,28,26-35,Sales,Sales Representative,Upto 5k,1,0.6335128032937865,High
+RM1069,28,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.7571322528033104,High
+RM1070,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.0969622358431299,Medium
+RM1071,28,26-35,Sales,Sales Executive,Upto 5k,0,0.07130166368903901,Medium
+RM1074,28,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.02782321306757129,Low
+RM1137,28,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.8045949455808393,High
+RM1152,28,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.09465837775061138,Medium
+RM1284,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.029269972299088776,Low
+RM1308,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09065951974368515,Medium
+RM1324,28,26-35,Human Resources,Human Resources,Upto 5k,0,0.03126778371607466,Low
+RM1338,28,26-35,Sales,Sales Representative,Upto 5k,0,0.05791620362292055,Medium
+RM1365,28,26-35,Sales,Sales Executive,5k-10k,0,0.047356499263403705,Medium
+RM1370,28,26-35,Sales,Sales Executive,5k-10k,1,0.6450723741299252,High
+RM1382,28,26-35,Research & Development,Research Scientist,Upto 5k,0,0.04078562472208166,Medium
+RM1391,28,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.5582548450833498,High
+RM012,29,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.06403517628730872,Medium
+RM016,29,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.07320002169355865,Medium
+RM072,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.016993715260636272,Low
+RM156,29,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.08202524836526193,Medium
+RM206,29,26-35,Sales,Sales Executive,5k-10k,1,0.5205201419024995,High
+RM218,29,26-35,Research & Development,Research Scientist,Upto 5k,1,0.4180813194304481,High
+RM228,29,26-35,Sales,Sales Executive,5k-10k,0,0.06383041481264622,Medium
+RM230,29,26-35,Research & Development,Research Scientist,Upto 5k,1,0.7301052488775612,High
+RM253,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.058352519492955404,Medium
+RM255,29,26-35,Sales,Sales Executive,5k-10k,0,0.037906957604690907,Low
+RM266,29,26-35,Sales,Sales Executive,5k-10k,0,0.1492645921564317,High
+RM283,29,26-35,Sales,Sales Executive,Upto 5k,0,0.032365781564635265,Low
+RM337,29,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.7519948003795007,High
+RM338,29,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.09735054030657105,Medium
+RM344,29,26-35,Sales,Sales Executive,5k-10k,0,0.09486692408518746,Medium
+RM350,29,26-35,Sales,Sales Executive,Upto 5k,0,0.023261418345158116,Low
+RM372,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.12849103899315206,High
+RM421,29,26-35,Research & Development,Research Director,10k-15k,0,0.02795420890217242,Low
+RM422,29,26-35,Research & Development,Research Scientist,Upto 5k,1,0.6893140319028886,High
+RM455,29,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.030246421945041423,Low
+RM508,29,26-35,Sales,Sales Executive,5k-10k,0,0.023175871900302264,Low
+RM520,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.040289032745560324,Medium
+RM547,29,26-35,Sales,Sales Representative,Upto 5k,0,0.26551280764706275,High
+RM556,29,26-35,Sales,Sales Representative,Upto 5k,0,0.07143171237053289,Medium
+RM573,29,26-35,Research & Development,Healthcare Representative,Upto 5k,0,0.05543505846399443,Medium
+RM590,29,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.7354544513457557,High
+RM595,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.024835838347184468,Low
+RM646,29,26-35,Sales,Sales Representative,Upto 5k,1,0.6939894133424391,High
+RM658,29,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.08301892770007796,Medium
+RM698,29,26-35,Sales,Sales Representative,Upto 5k,0,0.06255958853534486,Medium
+RM712,29,26-35,Research & Development,Research Scientist,Upto 5k,1,0.8970397508060302,High
+RM809,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.05187557188081966,Medium
+RM824,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.031179417628543926,Low
+RM826,29,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.04267110297229384,Medium
+RM837,29,26-35,Sales,Sales Executive,5k-10k,1,0.4338544624767768,High
+RM853,29,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.04135229517621885,Medium
+RM860,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.12699448578724792,Medium
+RM894,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.022534638959710737,Low
+RM904,29,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.053214576178512385,Medium
+RM906,29,26-35,Research & Development,Research Director,15k+,0,0.020936223029143157,Low
+RM933,29,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.5573144726537361,High
+RM1006,29,26-35,Human Resources,Human Resources,5k-10k,0,0.06661229174634496,Medium
+RM1008,29,26-35,Research & Development,Healthcare Representative,5k-10k,1,0.564910509717319,High
+RM1058,29,26-35,Sales,Sales Executive,5k-10k,1,0.7236194599637403,High
+RM1064,29,26-35,Sales,Sales Executive,5k-10k,0,0.03252320945263671,Low
+RM1073,29,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.05960207588618829,Medium
+RM1078,29,26-35,Research & Development,Research Scientist,Upto 5k,1,0.6853296631007626,High
+RM1091,29,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.05744092540821299,Medium
+RM1105,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.0828751829863336,Medium
+RM1123,29,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.18275613396046556,High
+RM1126,29,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.04217324084408386,Medium
+RM1173,29,26-35,Sales,Sales Executive,5k-10k,0,0.13401917612265454,High
+RM1189,29,26-35,Sales,Sales Executive,Upto 5k,0,0.1203818282548953,Medium
+RM1220,29,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.040659986757429795,Medium
+RM1250,29,26-35,Sales,Sales Representative,Upto 5k,1,0.6368749504292944,High
+RM1251,29,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.10562447013275367,Medium
+RM1259,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09723777763088134,Medium
+RM1314,29,26-35,Human Resources,Human Resources,Upto 5k,1,0.8032616770986931,High
+RM1319,29,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.07278214016641092,Medium
+RM1325,29,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.08890527375701601,Medium
+RM1330,29,26-35,Human Resources,Human Resources,Upto 5k,0,0.19801276472153537,High
+RM1333,29,26-35,Research & Development,Research Scientist,Upto 5k,1,0.9540833333333333,High
+RM1344,29,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.13242772636278088,High
+RM1366,29,26-35,Sales,Sales Representative,Upto 5k,1,0.8306785714285715,High
+RM1388,29,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.0518485442376463,Medium
+RM1443,29,26-35,Research & Development,Research Scientist,Upto 5k,1,0.6151530160224936,High
+RM1460,29,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.09454272315287934,Medium
+RM1461,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.11382765243749686,Medium
+RM1461,29,26-35,Research & Development,Research Scientist,Upto 5k,0,0.11382765243749686,Medium
+RM008,30,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.2053998302443278,High
+RM033,30,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.09079302424521062,Medium
+RM045,30,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.05447177766990721,Medium
+RM081,30,26-35,Research & Development,Laboratory Technician,5k-10k,0,0.04377976118823837,Medium
+RM089,30,26-35,Research & Development,Healthcare Representative,Upto 5k,0,0.029716343085699135,Low
+RM093,30,26-35,Sales,Sales Executive,5k-10k,0,0.04950231171006783,Medium
+RM121,30,26-35,Research & Development,Research Scientist,Upto 5k,0,0.0783427647479911,Medium
+RM140,30,26-35,Human Resources,Human Resources,5k-10k,0,0.07790190681476111,Medium
+RM144,30,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09330116423987599,Medium
+RM146,30,26-35,Research & Development,Research Scientist,Upto 5k,0,0.03498171698577212,Low
+RM147,30,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.04432857066185143,Medium
+RM168,30,26-35,Sales,Sales Executive,5k-10k,0,0.031970961469229904,Low
+RM174,30,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.0405134993855061,Medium
+RM212,30,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.05099893983530456,Medium
+RM215,30,26-35,Research & Development,Research Scientist,Upto 5k,1,0.6398981077890824,High
+RM217,30,26-35,Sales,Sales Executive,5k-10k,1,0.5554534240393431,High
+RM325,30,26-35,Research & Development,Research Scientist,5k-10k,0,0.02521077549083755,Low
+RM339,30,26-35,Sales,Sales Executive,5k-10k,0,0.04706440018633057,Medium
+RM355,30,26-35,Sales,Sales Executive,Upto 5k,0,0.10072005733341866,Medium
+RM382,30,26-35,Sales,Sales Representative,Upto 5k,0,0.16996004357960878,High
+RM386,30,26-35,Research & Development,Research Scientist,Upto 5k,1,0.9069816711590296,High
+RM403,30,26-35,Sales,Sales Executive,5k-10k,0,0.06596081027884938,Medium
+RM411,30,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.050853079323284284,Medium
+RM420,30,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.030536694026524386,Low
+RM424,30,26-35,Sales,Sales Executive,5k-10k,0,0.10551537112195962,Medium
+RM427,30,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.030892882512310083,Low
+RM438,30,26-35,Sales,Sales Representative,Upto 5k,0,0.08742298703018593,Medium
+RM481,30,26-35,Sales,Sales Representative,Upto 5k,1,0.6651119894598156,High
+RM502,30,26-35,Research & Development,Research Scientist,Upto 5k,0,0.12905999707810079,High
+RM546,30,26-35,Sales,Sales Executive,5k-10k,0,0.05562141258112573,Medium
+RM582,30,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.03524301593150553,Low
+RM603,30,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.1209769285027583,Medium
+RM624,30,26-35,Research & Development,Research Scientist,Upto 5k,0,0.034738264542198895,Low
+RM703,30,26-35,Sales,Sales Executive,5k-10k,0,0.07095274715715505,Medium
+RM721,30,26-35,Research & Development,Research Scientist,Upto 5k,1,0.76452861462814,High
+RM731,30,26-35,Research & Development,Research Director,10k-15k,0,0.054846829758139135,Medium
+RM733,30,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.5726221129035884,High
+RM783,30,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.0382756668353693,Low
+RM845,30,26-35,Sales,Sales Executive,5k-10k,0,0.04087612578078515,Medium
+RM866,30,26-35,Sales,Sales Executive,Upto 5k,0,0.05116937245240302,Medium
+RM875,30,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.02310345485141943,Low
+RM887,30,26-35,Research & Development,Research Scientist,Upto 5k,0,0.11455562130991004,Medium
+RM932,30,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.07323478722421806,Medium
+RM942,30,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.07373572167213042,Medium
+RM949,30,26-35,Research & Development,Manager,10k-15k,0,0.06486815297309366,Medium
+RM1014,30,26-35,Sales,Sales Executive,Upto 5k,0,0.06004436754245174,Medium
+RM1050,30,26-35,Sales,Sales Executive,5k-10k,0,0.05252374594697628,Medium
+RM1053,30,26-35,Research & Development,Research Scientist,Upto 5k,0,0.10861397550707919,Medium
+RM1065,30,26-35,Human Resources,Human Resources,Upto 5k,0,0.03754618321512386,Low
+RM1107,30,26-35,Sales,Sales Executive,5k-10k,1,0.3591821978961661,High
+RM1110,30,26-35,Sales,Sales Executive,5k-10k,0,0.05141626464810236,Medium
+RM1142,30,26-35,Research & Development,Research Scientist,Upto 5k,0,0.05402036468014418,Medium
+RM1234,30,26-35,Research & Development,Research Scientist,Upto 5k,0,0.04815042670836443,Medium
+RM1245,30,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09884313531259954,Medium
+RM1247,30,26-35,Human Resources,Human Resources,Upto 5k,1,0.5686774797496608,High
+RM1252,30,26-35,Sales,Sales Executive,5k-10k,0,0.06679469270266536,Medium
+RM1260,30,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.0429190695271586,Medium
+RM1297,30,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.06707487556143073,Medium
+RM1339,30,26-35,Sales,Sales Representative,Upto 5k,1,0.7089894134167719,High
+RM1413,30,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.033789392620994646,Low
+RM013,31,26-35,Research & Development,Research Scientist,Upto 5k,0,0.07548063483888608,Medium
+RM059,31,26-35,Research & Development,Laboratory Technician,5k-10k,0,0.01600771884653134,Low
+RM073,31,26-35,Research & Development,Research Scientist,Upto 5k,0,0.1339137645648873,High
+RM076,31,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.0321894250370673,Low
+RM125,31,26-35,Sales,Sales Executive,5k-10k,1,0.5899810931697262,High
+RM133,31,26-35,Sales,Sales Executive,Upto 5k,1,0.6020485024812056,High
+RM181,31,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09650405783643051,Medium
+RM225,31,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.05274341625037717,Medium
+RM246,31,26-35,Research & Development,Research Director,10k-15k,0,0.03242630590584038,Low
+RM260,31,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.5381179509421647,High
+RM267,31,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.04711560687078286,Medium
+RM293,31,26-35,Sales,Sales Representative,Upto 5k,0,0.11412829535971537,Medium
+RM304,31,26-35,Sales,Sales Executive,5k-10k,0,0.06057396613482448,Medium
+RM310,31,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09486058155366575,Medium
+RM311,31,26-35,Human Resources,Human Resources,5k-10k,0,0.14445242090750446,High
+RM313,31,26-35,Research & Development,Research Scientist,Upto 5k,0,0.12702672897277614,Medium
+RM322,31,26-35,Sales,Sales Executive,5k-10k,0,0.026834041805302817,Low
+RM326,31,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.03415491712697904,Low
+RM343,31,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.08760822121578958,Medium
+RM370,31,26-35,Research & Development,Research Scientist,Upto 5k,0,0.26706585110191067,High
+RM395,31,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.04290675732754656,Medium
+RM400,31,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.03944041881272449,Medium
+RM435,31,26-35,Research & Development,Manufacturing Director,10k-15k,0,0.015663675347632047,Low
+RM440,31,26-35,Research & Development,Healthcare Representative,5k-10k,1,0.63382410699848,High
+RM451,31,26-35,Sales,Sales Executive,5k-10k,0,0.14185924347221815,High
+RM457,31,26-35,Sales,Manager,10k-15k,0,0.04704024335606953,Medium
+RM483,31,26-35,Sales,Sales Executive,Upto 5k,1,0.46711520797914086,High
+RM485,31,26-35,Sales,Sales Executive,5k-10k,0,0.0316952640770278,Low
+RM645,31,26-35,Research & Development,Research Scientist,Upto 5k,0,0.11666894544189516,Medium
+RM676,31,26-35,Sales,Sales Representative,Upto 5k,0,0.08917174491526099,Medium
+RM680,31,26-35,Sales,Sales Executive,5k-10k,0,0.0773716920789405,Medium
+RM691,31,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.04067294667019568,Medium
+RM710,31,26-35,Research & Development,Research Scientist,Upto 5k,1,0.7335624864901181,High
+RM727,31,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.028702777333263256,Low
+RM819,31,26-35,Sales,Sales Representative,Upto 5k,0,0.0678418382262686,Medium
+RM832,31,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.44554925089234765,High
+RM896,31,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.06198355584879617,Medium
+RM897,31,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.0945270566605882,Medium
+RM951,31,26-35,Sales,Sales Executive,5k-10k,0,0.06148800375064895,Medium
+RM953,31,26-35,Sales,Sales Representative,Upto 5k,1,0.751837227936998,High
+RM981,31,26-35,Sales,Sales Representative,Upto 5k,1,0.6457774960558672,High
+RM986,31,26-35,Research & Development,Manufacturing Director,5k-10k,1,0.4377933770169408,High
+RM1013,31,26-35,Sales,Sales Representative,Upto 5k,1,0.8613086080586081,High
+RM1015,31,26-35,Research & Development,Research Director,15k+,0,0.12209727741157116,Medium
+RM1017,31,26-35,Research & Development,Research Scientist,Upto 5k,1,0.8803784273513632,High
+RM1031,31,26-35,Sales,Sales Executive,10k-15k,0,0.08777830397927533,Medium
+RM1034,31,26-35,Research & Development,Manufacturing Director,5k-10k,1,0.5051186482842693,High
+RM1036,31,26-35,Human Resources,Human Resources,Upto 5k,0,0.08007871871236194,Medium
+RM1037,31,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.5545640752887414,High
+RM1086,31,26-35,Research & Development,Research Scientist,Upto 5k,1,0.43330297224998804,High
+RM1145,31,26-35,Sales,Sales Executive,5k-10k,0,0.03952823151588929,Medium
+RM1192,31,26-35,Sales,Sales Executive,5k-10k,0,0.03423438738146036,Low
+RM1228,31,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.04164382621706325,Medium
+RM1240,31,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.0751790143716116,Medium
+RM1248,31,26-35,Sales,Sales Executive,5k-10k,0,0.047622895811893676,Medium
+RM1258,31,26-35,Sales,Sales Executive,5k-10k,1,0.5973400637546349,High
+RM1275,31,26-35,Sales,Sales Executive,5k-10k,0,0.06383920480197028,Medium
+RM1307,31,26-35,Sales,Sales Executive,5k-10k,0,0.029964575070075695,Low
+RM1313,31,26-35,Human Resources,Human Resources,Upto 5k,1,0.6571784500738994,High
+RM1342,31,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.027861645599180897,Low
+RM1359,31,26-35,Sales,Sales Executive,5k-10k,0,0.030611539659853335,Low
+RM1361,31,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.11170660846767203,Medium
+RM1383,31,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09823649926667892,Medium
+RM1390,31,26-35,Research & Development,Research Scientist,5k-10k,0,0.06540638366163332,Medium
+RM1396,31,26-35,Sales,Sales Executive,5k-10k,1,0.5571556285286398,High
+RM1403,31,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.18062669214843127,High
+RM1406,31,26-35,Research & Development,Research Director,10k-15k,0,0.02476908084907582,Low
+RM1418,31,26-35,Sales,Sales Representative,Upto 5k,0,0.08283455731966269,Medium
+RM1464,31,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.06367630176073319,Medium
+RM1464,31,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.06367630176073319,Medium
+RM006,32,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.056358189006409,Medium
+RM017,32,26-35,Research & Development,Research Scientist,Upto 5k,0,0.12800650235625122,High
+RM027,32,26-35,Research & Development,Research Scientist,Upto 5k,1,0.783193909450528,High
+RM061,32,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.04205066541671847,Medium
+RM074,32,26-35,Research & Development,Research Scientist,5k-10k,0,0.027865937114130004,Low
+RM095,32,26-35,Sales,Sales Executive,5k-10k,0,0.06517814008005078,Medium
+RM102,32,26-35,Research & Development,Research Scientist,Upto 5k,0,0.14529751689298157,High
+RM141,32,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.5920609038620575,High
+RM145,32,26-35,Sales,Sales Executive,Upto 5k,0,0.06373880783411029,Medium
+RM155,32,26-35,Sales,Sales Executive,5k-10k,0,0.04734132291642844,Medium
+RM170,32,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09259234012807754,Medium
+RM211,32,26-35,Sales,Sales Executive,10k-15k,1,0.5658627101569715,High
+RM239,32,26-35,Sales,Sales Representative,Upto 5k,0,0.08164922956221927,Medium
+RM240,32,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.5397947538085432,High
+RM242,32,26-35,Sales,Sales Executive,Upto 5k,0,0.05773527255340947,Medium
+RM261,32,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.0863607929128143,Medium
+RM263,32,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.1033742893454428,Medium
+RM307,32,26-35,Sales,Sales Executive,5k-10k,0,0.027442589628937017,Low
+RM320,32,26-35,Sales,Sales Executive,5k-10k,0,0.11122940996200181,Medium
+RM323,32,26-35,Research & Development,Research Scientist,5k-10k,0,0.097229008419767,Medium
+RM352,32,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.02562250566859815,Low
+RM470,32,26-35,Sales,Sales Executive,Upto 5k,1,0.465594623540856,High
+RM501,32,26-35,Research & Development,Research Scientist,5k-10k,0,0.08401340858307968,Medium
+RM528,32,26-35,Sales,Sales Executive,5k-10k,0,0.04318994759558461,Medium
+RM532,32,26-35,Research & Development,Research Director,10k-15k,0,0.043895823337421015,Medium
+RM559,32,26-35,Research & Development,Laboratory Technician,5k-10k,0,0.0330475761442203,Low
+RM601,32,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.0169513772234553,Low
+RM623,32,26-35,Sales,Sales Executive,Upto 5k,0,0.04519022706539419,Medium
+RM627,32,26-35,Research & Development,Research Scientist,5k-10k,0,0.025237350677129778,Low
+RM638,32,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.04392981925007531,Medium
+RM642,32,26-35,Sales,Sales Executive,5k-10k,0,0.03434494014412982,Low
+RM657,32,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.8444252079619726,High
+RM683,32,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.07565141039852116,Medium
+RM693,32,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.035279095473964774,Low
+RM757,32,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.1086619950317031,Medium
+RM851,32,26-35,Sales,Sales Representative,Upto 5k,0,0.10346804132898586,Medium
+RM881,32,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.14373078163780417,High
+RM882,32,26-35,Research & Development,Research Scientist,Upto 5k,0,0.06268637725208226,Medium
+RM936,32,26-35,Sales,Sales Executive,5k-10k,0,0.018779668012481352,Low
+RM940,32,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.19104430757663302,High
+RM992,32,26-35,Sales,Sales Executive,Upto 5k,0,0.14873751173309466,High
+RM1027,32,26-35,Sales,Sales Executive,5k-10k,0,0.0372891192026966,Low
+RM1076,32,26-35,Research & Development,Manager,10k-15k,0,0.04597509629090707,Medium
+RM1102,32,26-35,Research & Development,Research Scientist,5k-10k,0,0.025222968913169833,Low
+RM1114,32,26-35,Research & Development,Research Scientist,Upto 5k,0,0.020500633914076923,Low
+RM1140,32,26-35,Research & Development,Research Scientist,Upto 5k,0,0.03586029001370359,Low
+RM1191,32,26-35,Research & Development,Research Scientist,5k-10k,0,0.02044851470852639,Low
+RM1206,32,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.7377554771131954,High
+RM1227,32,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09263646233787019,Medium
+RM1238,32,26-35,Sales,Sales Executive,5k-10k,1,0.6416001149086789,High
+RM1242,32,26-35,Sales,Sales Executive,5k-10k,0,0.08510436090792232,Medium
+RM1261,32,26-35,Research & Development,Research Scientist,Upto 5k,0,0.05155411727327236,Medium
+RM1320,32,26-35,Sales,Sales Executive,Upto 5k,0,0.1387977604075365,High
+RM1327,32,26-35,Sales,Sales Executive,5k-10k,1,0.6417555244091697,High
+RM1376,32,26-35,Research & Development,Research Scientist,Upto 5k,1,0.6813795188501871,High
+RM1389,32,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.045983766284167046,Medium
+RM1395,32,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.09988254221807674,Medium
+RM1427,32,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.08134239621492095,Medium
+RM1429,32,26-35,Sales,Sales Representative,Upto 5k,0,0.08791908645244607,Medium
+RM1432,32,26-35,Sales,Sales Executive,10k-15k,0,0.040921657314002234,Medium
+RM1450,32,26-35,Research & Development,Research Scientist,Upto 5k,0,0.0948712952110809,Medium
+RM004,33,26-35,Research & Development,Research Scientist,Upto 5k,0,0.16856403472528758,High
+RM031,33,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.14462268076658163,High
+RM040,33,26-35,Sales,Sales Executive,5k-10k,0,0.0725144110039619,Medium
+RM056,33,26-35,Research & Development,Research Director,10k-15k,0,0.11669435749220217,Medium
+RM122,33,26-35,Sales,Sales Executive,5k-10k,0,0.0275089250814179,Low
+RM177,33,26-35,Research & Development,Research Scientist,Upto 5k,0,0.06272127124750382,Medium
+RM186,33,26-35,Research & Development,Research Scientist,Upto 5k,0,0.027073847769624355,Low
+RM222,33,26-35,Research & Development,Research Scientist,Upto 5k,0,0.08890692674481883,Medium
+RM235,33,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.629406035106182,High
+RM237,33,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.6317593831114159,High
+RM247,33,26-35,Research & Development,Research Scientist,Upto 5k,0,0.03979719419509111,Medium
+RM314,33,26-35,Research & Development,Manager,10k-15k,0,0.034155482557849955,Low
+RM329,33,26-35,Sales,Sales Executive,Upto 5k,0,0.0379324228934277,Low
+RM364,33,26-35,Sales,Sales Representative,Upto 5k,1,0.8130888992611885,High
+RM436,33,26-35,Research & Development,Manager,10k-15k,1,0.5419849194644386,High
+RM437,33,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.6007054857352929,High
+RM456,33,26-35,Research & Development,Research Director,15k+,0,0.03806991428062558,Low
+RM500,33,26-35,Sales,Sales Executive,5k-10k,0,0.03501850649149948,Low
+RM510,33,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.02571788054281522,Low
+RM515,33,26-35,Research & Development,Research Scientist,Upto 5k,1,0.6213145464740051,High
+RM563,33,26-35,Research & Development,Research Scientist,Upto 5k,1,0.6077501979771261,High
+RM591,33,26-35,Research & Development,Research Director,10k-15k,0,0.07103311792052656,Medium
+RM592,33,26-35,Sales,Sales Executive,5k-10k,1,0.5601651428866805,High
+RM620,33,26-35,Sales,Sales Executive,Upto 5k,0,0.08163096619740133,Medium
+RM656,33,26-35,Human Resources,Human Resources,Upto 5k,0,0.14443117699923147,High
+RM674,33,26-35,Research & Development,Research Scientist,Upto 5k,0,0.234699417788797,High
+RM695,33,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.03827046508412024,Low
+RM711,33,26-35,Sales,Manager,15k+,0,0.02529268978787139,Low
+RM713,33,26-35,Research & Development,Research Scientist,Upto 5k,0,0.060373967134190035,Medium
+RM716,33,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.054575626421694654,Medium
+RM755,33,26-35,Sales,Sales Representative,Upto 5k,0,0.08688026711223752,Medium
+RM791,33,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.039635985586399934,Medium
+RM793,33,26-35,Research & Development,Research Scientist,Upto 5k,1,0.47820476492852365,High
+RM799,33,26-35,Research & Development,Research Scientist,Upto 5k,1,0.8056324582588456,High
+RM803,33,26-35,Sales,Sales Executive,Upto 5k,0,0.0357240870005302,Low
+RM830,33,26-35,Sales,Sales Executive,5k-10k,1,0.5234629675698134,High
+RM864,33,26-35,Human Resources,Human Resources,Upto 5k,0,0.06132532548457314,Medium
+RM873,33,26-35,Sales,Sales Executive,Upto 5k,0,0.048609595279824294,Medium
+RM884,33,26-35,Research & Development,Research Scientist,Upto 5k,0,0.042772172649214,Medium
+RM909,33,26-35,Sales,Sales Executive,5k-10k,0,0.03748566903031933,Low
+RM991,33,26-35,Sales,Sales Executive,5k-10k,0,0.09865374698721155,Medium
+RM1048,33,26-35,Sales,Sales Executive,Upto 5k,0,0.03005908532136026,Low
+RM1067,33,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.11661800408554117,Medium
+RM1075,33,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.10336020755492413,Medium
+RM1092,33,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.06230966575395771,Medium
+RM1096,33,26-35,Research & Development,Laboratory Technician,5k-10k,0,0.06693631081591107,Medium
+RM1106,33,26-35,Sales,Sales Executive,5k-10k,0,0.07821350645420756,Medium
+RM1190,33,26-35,Sales,Sales Executive,5k-10k,0,0.04208790005359308,Medium
+RM1199,33,26-35,Sales,Sales Executive,5k-10k,0,0.0790929669550905,Medium
+RM1211,33,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.05954518839436733,Medium
+RM1254,33,26-35,Sales,Sales Executive,5k-10k,0,0.06832340149932245,Medium
+RM1256,33,26-35,Sales,Sales Executive,5k-10k,1,0.7547772770579587,High
+RM1266,33,26-35,Research & Development,Research Scientist,Upto 5k,0,0.05297607096913101,Medium
+RM1283,33,26-35,Research & Development,Research Scientist,Upto 5k,0,0.0386537018926079,Low
+RM1364,33,26-35,Sales,Sales Executive,5k-10k,0,0.058312373165329445,Medium
+RM1399,33,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.014121095312956234,Low
+RM1416,33,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.1099981331181576,Medium
+RM1426,33,26-35,Research & Development,Healthcare Representative,Upto 5k,0,0.09361626916186197,Medium
+RM014,34,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.07558142548667596,Medium
+RM023,34,26-35,Research & Development,Research Director,10k-15k,0,0.046691972672975125,Medium
+RM025,34,26-35,Research & Development,Research Scientist,Upto 5k,1,0.31769836476989544,High
+RM047,34,26-35,Sales,Sales Executive,Upto 5k,0,0.08885401692057872,Medium
+RM085,34,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.05201138902570669,Medium
+RM104,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.029188322033012207,Low
+RM112,34,26-35,Research & Development,Laboratory Technician,5k-10k,1,0.5491144561474961,High
+RM115,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.060130561318181466,Medium
+RM117,34,26-35,Research & Development,Manager,10k-15k,0,0.03468436417679118,Low
+RM160,34,26-35,Sales,Sales Representative,Upto 5k,0,0.060276055406361016,Medium
+RM182,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.0852767526194072,Medium
+RM189,34,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.018295109393582296,Low
+RM203,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.10211386926944999,Medium
+RM248,34,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.03171586181799613,Low
+RM379,34,26-35,Sales,Sales Executive,5k-10k,1,0.686958693968978,High
+RM394,34,26-35,Sales,Sales Executive,5k-10k,0,0.06079946980045304,Medium
+RM416,34,26-35,Sales,Sales Representative,Upto 5k,1,0.6503966924148508,High
+RM433,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.01086134275396988,Low
+RM441,34,26-35,Human Resources,Human Resources,5k-10k,1,0.6148684467751189,High
+RM463,34,26-35,Sales,Sales Executive,5k-10k,0,0.07127876920300433,Medium
+RM482,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09429581217170062,Medium
+RM495,34,26-35,Sales,Sales Representative,Upto 5k,0,0.1279319634924244,Medium
+RM504,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.020502385495678854,Low
+RM525,34,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.04378428048538281,Medium
+RM550,34,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.0605602282078688,Medium
+RM561,34,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.04729821731385602,Medium
+RM568,34,26-35,Sales,Sales Executive,5k-10k,0,0.0647485715281744,Medium
+RM575,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.040505162179496165,Medium
+RM580,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.08956644119570316,Medium
+RM584,34,26-35,Sales,Sales Executive,5k-10k,0,0.0406454508609956,Medium
+RM607,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.04246658927428444,Medium
+RM614,34,26-35,Human Resources,Human Resources,Upto 5k,0,0.08822501940087653,Medium
+RM672,34,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.1279076310276555,Medium
+RM758,34,26-35,Sales,Sales Executive,5k-10k,0,0.08958491362589284,Medium
+RM764,34,26-35,Sales,Sales Representative,Upto 5k,0,0.16314571775224715,High
+RM795,34,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.036384450902184395,Low
+RM804,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.06079590265840262,Medium
+RM823,34,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.04371472656809611,Medium
+RM835,34,26-35,Sales,Sales Executive,5k-10k,0,0.07724094229020963,Medium
+RM848,34,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.043474598936954045,Medium
+RM907,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.15557747016560422,High
+RM918,34,26-35,Sales,Sales Executive,Upto 5k,0,0.15267484266488246,High
+RM921,34,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.025278135280494152,Low
+RM924,34,26-35,Human Resources,Human Resources,Upto 5k,0,0.03791157019907093,Low
+RM959,34,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.06342796829569032,Medium
+RM965,34,26-35,Sales,Sales Executive,5k-10k,0,0.07578319873953548,Medium
+RM978,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.09695843250013975,Medium
+RM980,34,26-35,Research & Development,Laboratory Technician,5k-10k,0,0.044632253886539956,Medium
+RM984,34,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.054714716640800194,Medium
+RM1016,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.04093399756918382,Medium
+RM1028,34,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.03958492628815485,Medium
+RM1040,34,26-35,Human Resources,Human Resources,Upto 5k,1,0.6171371416192357,High
+RM1049,34,26-35,Sales,Sales Executive,Upto 5k,0,0.06144246671809164,Medium
+RM1056,34,26-35,Research & Development,Research Director,15k+,0,0.045789988730375646,Medium
+RM1059,34,26-35,Sales,Sales Executive,Upto 5k,1,0.7229965919476653,High
+RM1085,34,26-35,Sales,Sales Executive,5k-10k,0,0.10323388813803078,Medium
+RM1088,34,26-35,Sales,Sales Representative,Upto 5k,0,0.09665986933165513,Medium
+RM1116,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.19251157603676058,High
+RM1118,34,26-35,Research & Development,Research Scientist,5k-10k,0,0.05058876013143821,Medium
+RM1132,34,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.04575943187648297,Medium
+RM1147,34,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.052287330668308485,Medium
+RM1180,34,26-35,Research & Development,Research Scientist,5k-10k,0,0.019830667643995797,Low
+RM1209,34,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.017243495038703618,Low
+RM1213,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.06532311473271103,Medium
+RM1253,34,26-35,Research & Development,Research Scientist,Upto 5k,0,0.1575461919508755,High
+RM1268,34,26-35,Sales,Sales Executive,Upto 5k,0,0.032705013153544786,Low
+RM1271,34,26-35,Sales,Sales Executive,5k-10k,0,0.140698498955313,High
+RM1291,34,26-35,Research & Development,Laboratory Technician,5k-10k,1,0.25444375709609707,High
+RM1301,34,26-35,Sales,Sales Executive,5k-10k,0,0.030347255378207583,Low
+RM1343,34,26-35,Sales,Sales Executive,5k-10k,0,0.07286359102683218,Medium
+RM1354,34,26-35,Research & Development,Research Scientist,Upto 5k,1,0.7355263207459702,High
+RM1360,34,26-35,Sales,Sales Executive,5k-10k,0,0.08037075997730567,Medium
+RM1369,34,26-35,Research & Development,Research Scientist,5k-10k,0,0.095709555363326,Medium
+RM1385,34,26-35,Sales,Sales Executive,5k-10k,0,0.08552498528831672,Medium
+RM1386,34,26-35,Sales,Sales Executive,5k-10k,0,0.0450919363808983,Medium
+RM1447,34,26-35,Sales,Sales Executive,5k-10k,0,0.0594154637199722,Medium
+RM1470,34,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.042887869982220675,Medium
+RM1470,34,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.042887869982220675,Medium
+RM011,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.06016781064929318,Medium
+RM038,35,26-35,Sales,Sales Representative,Upto 5k,0,0.116552373883245,Medium
+RM041,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.06595481401639597,Medium
+RM050,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.14184380409144365,High
+RM054,35,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.03729394222744974,Low
+RM057,35,26-35,Sales,Sales Executive,5k-10k,0,0.03991791281127405,Medium
+RM058,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.21276192091746077,High
+RM069,35,26-35,Research & Development,Research Scientist,Upto 5k,0,0.06081905473412227,Medium
+RM077,35,26-35,Sales,Sales Executive,Upto 5k,0,0.06105023994590173,Medium
+RM082,35,26-35,Research & Development,Research Scientist,Upto 5k,0,0.07032245326893309,Medium
+RM152,35,26-35,Sales,Sales Executive,5k-10k,0,0.046699432581978506,Medium
+RM193,35,26-35,Research & Development,Manufacturing Director,5k-10k,1,0.5474846687872753,High
+RM197,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.024701248674644027,Low
+RM229,35,26-35,Sales,Sales Executive,5k-10k,0,0.06269519678860865,Medium
+RM277,35,26-35,Research & Development,Manager,10k-15k,0,0.02013086890614635,Low
+RM298,35,26-35,Sales,Sales Executive,5k-10k,0,0.03395892551197382,Low
+RM345,35,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.017924447476179408,Low
+RM373,35,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.061883123476667745,Medium
+RM431,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.07495333742087407,Medium
+RM439,35,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.06076722472097996,Medium
+RM448,35,26-35,Sales,Sales Executive,Upto 5k,0,0.11611187705586799,Medium
+RM462,35,26-35,Sales,Sales Executive,Upto 5k,0,0.07302528805799365,Medium
+RM484,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.06472528191745523,Medium
+RM509,35,26-35,Research & Development,Research Scientist,5k-10k,0,0.03710080228383588,Low
+RM516,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.13982269062025657,High
+RM558,35,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.028990994630300262,Low
+RM581,35,26-35,Sales,Sales Representative,Upto 5k,0,0.058621903254018025,Medium
+RM597,35,26-35,Research & Development,Research Scientist,Upto 5k,0,0.06457763208926968,Medium
+RM612,35,26-35,Research & Development,Manufacturing Director,10k-15k,0,0.02407719547883515,Low
+RM621,35,26-35,Research & Development,Research Scientist,Upto 5k,0,0.07955860090791257,Medium
+RM636,35,26-35,Research & Development,Manufacturing Director,10k-15k,0,0.03461046410580368,Low
+RM637,35,26-35,Research & Development,Research Scientist,Upto 5k,1,0.7093101639018596,High
+RM648,35,26-35,Research & Development,Manufacturing Director,10k-15k,0,0.05043310739840936,Medium
+RM677,35,26-35,Research & Development,Healthcare Representative,Upto 5k,0,0.09014280154274074,Medium
+RM699,35,26-35,Sales,Sales Executive,Upto 5k,0,0.0684203126649375,Medium
+RM705,35,26-35,Sales,Sales Executive,5k-10k,0,0.02573683976163402,Low
+RM726,35,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.6121401395303507,High
+RM730,35,26-35,Research & Development,Healthcare Representative,10k-15k,0,0.06761087885802726,Medium
+RM741,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.03828073139725554,Low
+RM792,35,26-35,Sales,Sales Executive,5k-10k,1,0.6411852114632793,High
+RM821,35,26-35,Sales,Sales Executive,Upto 5k,0,0.021445907035376823,Low
+RM836,35,26-35,Human Resources,Human Resources,Upto 5k,0,0.09574980979921588,Medium
+RM841,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.08949233871454582,Medium
+RM847,35,26-35,Research & Development,Manufacturing Director,10k-15k,0,0.01879684063210161,Low
+RM849,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.05660881734762523,Medium
+RM871,35,26-35,Sales,Sales Executive,5k-10k,0,0.0806704599309744,Medium
+RM889,35,26-35,Sales,Sales Executive,10k-15k,0,0.12280107370360151,Medium
+RM925,35,26-35,Research & Development,Research Scientist,Upto 5k,0,0.10982450632630765,Medium
+RM962,35,26-35,Research & Development,Research Scientist,Upto 5k,0,0.08787925992579643,Medium
+RM974,35,26-35,Research & Development,Laboratory Technician,5k-10k,0,0.0209547368209045,Low
+RM982,35,26-35,Sales,Sales Executive,Upto 5k,1,0.4653476933492129,High
+RM1003,35,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.047835376056165495,Medium
+RM1060,35,26-35,Sales,Sales Representative,Upto 5k,0,0.10008269914984501,Medium
+RM1082,35,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.033695941022334745,Low
+RM1101,35,26-35,Sales,Sales Representative,Upto 5k,0,0.07264275000661038,Medium
+RM1109,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.07922455384061203,Medium
+RM1111,35,26-35,Research & Development,Laboratory Technician,Upto 5k,1,0.7772196969696971,High
+RM1124,35,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.0825778768499799,Medium
+RM1131,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.017214524640182877,Low
+RM1135,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.11349075193803086,Medium
+RM1151,35,26-35,Research & Development,Research Scientist,5k-10k,0,0.056454770696033316,Medium
+RM1158,35,26-35,Research & Development,Healthcare Representative,Upto 5k,0,0.022981198516281026,Low
+RM1163,35,26-35,Sales,Sales Executive,10k-15k,1,0.5809272251351255,High
+RM1168,35,26-35,Sales,Sales Executive,5k-10k,1,0.6617859593885576,High
+RM1187,35,26-35,Sales,Sales Executive,Upto 5k,1,0.6780305230250243,High
+RM1216,35,26-35,Research & Development,Research Scientist,Upto 5k,0,0.163629172448927,High
+RM1233,35,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.02375710278070629,Low
+RM1282,35,26-35,Sales,Sales Executive,5k-10k,1,0.6071740950986736,High
+RM1289,35,26-35,Research & Development,Manufacturing Director,5k-10k,0,0.013132215617206275,Low
+RM1303,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.05054964828554407,Medium
+RM1346,35,26-35,Research & Development,Manufacturing Director,Upto 5k,0,0.08488006460877008,Medium
+RM1381,35,26-35,Sales,Sales Executive,5k-10k,0,0.04314369039837401,Medium
+RM1393,35,26-35,Sales,Sales Executive,5k-10k,0,0.06999560790808793,Medium
+RM1423,35,26-35,Research & Development,Laboratory Technician,Upto 5k,0,0.13771785690118699,High
+RM1425,35,26-35,Research & Development,Research Scientist,5k-10k,0,0.04156289373284808,Medium
+RM1451,35,26-35,Human Resources,Human Resources,5k-10k,0,0.08578002042123162,Medium
+RM1457,35,26-35,Research & Development,Healthcare Representative,5k-10k,0,0.04798092603286496,Medium
+RM1459,35,26-35,Research & Development,Research Scientist,Upto 5k,0,0.03243950381496237,Low
+RM010,36,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.03434069175910266,Low
+RM022,36,36-45,Sales,Sales Representative,Upto 5k,1,0.6109059768040767,High
+RM039,36,36-45,Research & Development,Research Scientist,Upto 5k,0,0.13538867892639095,High
+RM065,36,36-45,Research & Development,Healthcare Representative,10k-15k,0,0.044634225892522916,Medium
+RM067,36,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.030839628989290695,Low
+RM070,36,36-45,Research & Development,Research Scientist,Upto 5k,1,0.6485037573008003,High
+RM075,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.08665744517093668,Medium
+RM118,36,36-45,Sales,Sales Executive,5k-10k,0,0.07324333773655839,Medium
+RM119,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.1846003839592209,High
+RM136,36,36-45,Research & Development,Manufacturing Director,Upto 5k,0,0.02688179276544575,Low
+RM173,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.08248798581801854,Medium
+RM208,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.08050287955076212,Medium
+RM221,36,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.02873057156520631,Low
+RM270,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.04877548286275121,Medium
+RM292,36,36-45,Research & Development,Research Scientist,Upto 5k,0,0.07209112552648961,Medium
+RM299,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.055761238063495935,Medium
+RM306,36,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.027083574610184423,Low
+RM359,36,36-45,Sales,Sales Executive,5k-10k,0,0.06799202729898812,Medium
+RM360,36,36-45,Sales,Sales Executive,5k-10k,0,0.046177482418842494,Medium
+RM378,36,36-45,Research & Development,Research Scientist,Upto 5k,0,0.036504317721106544,Low
+RM385,36,36-45,Sales,Sales Executive,5k-10k,0,0.05659586513694587,Medium
+RM443,36,36-45,Sales,Sales Executive,5k-10k,0,0.08023162792109317,Medium
+RM512,36,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.04059134046925144,Medium
+RM542,36,36-45,Research & Development,Research Director,10k-15k,0,0.036612176031695136,Low
+RM570,36,36-45,Sales,Sales Executive,5k-10k,0,0.06315897130018319,Medium
+RM594,36,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.018423938410045252,Low
+RM600,36,36-45,Human Resources,Human Resources,Upto 5k,0,0.05786452896041986,Medium
+RM622,36,36-45,Sales,Sales Executive,5k-10k,0,0.032560202007095695,Low
+RM634,36,36-45,Human Resources,Human Resources,Upto 5k,0,0.11514509923680549,Medium
+RM665,36,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.04373683868649051,Medium
+RM681,36,36-45,Research & Development,Research Scientist,Upto 5k,0,0.06761422343784963,Medium
+RM688,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.029076522150066758,Low
+RM694,36,36-45,Sales,Sales Executive,10k-15k,1,0.5083925758642303,High
+RM709,36,36-45,Sales,Sales Executive,5k-10k,0,0.048273811308946694,Medium
+RM753,36,36-45,Research & Development,Laboratory Technician,Upto 5k,1,0.615038477420534,High
+RM762,36,36-45,Research & Development,Laboratory Technician,Upto 5k,1,0.5172874054031262,High
+RM774,36,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.040654590788208905,Medium
+RM818,36,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.06793042084157172,Medium
+RM874,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.02889834128176408,Low
+RM883,36,36-45,Research & Development,Manufacturing Director,10k-15k,0,0.02569428705764033,Low
+RM901,36,36-45,Research & Development,Research Scientist,Upto 5k,0,0.04424248932084691,Medium
+RM928,36,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.07892576764152795,Medium
+RM943,36,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.08791291028721826,Medium
+RM969,36,36-45,Sales,Sales Executive,Upto 5k,0,0.07122386031488265,Medium
+RM1012,36,36-45,Sales,Sales Executive,5k-10k,0,0.08457823712465753,Medium
+RM1019,36,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.024539902502246184,Low
+RM1020,36,36-45,Sales,Sales Executive,5k-10k,0,0.06697423133057898,Medium
+RM1103,36,36-45,Sales,Sales Representative,Upto 5k,0,0.14261749477187619,High
+RM1122,36,36-45,Sales,Sales Executive,5k-10k,0,0.07455573661317415,Medium
+RM1129,36,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.05816044011977483,Medium
+RM1146,36,36-45,Research & Development,Manufacturing Director,Upto 5k,0,0.07093408202207703,Medium
+RM1174,36,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.017315300117106837,Low
+RM1181,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.1345763581193742,High
+RM1183,36,36-45,Research & Development,Manufacturing Director,Upto 5k,0,0.047290225825529796,Medium
+RM1184,36,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.035014507029825656,Low
+RM1200,36,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.03542841381073449,Low
+RM1221,36,36-45,Sales,Sales Representative,Upto 5k,0,0.043739856486382934,Medium
+RM1237,36,36-45,Sales,Sales Executive,5k-10k,1,0.6361259657782129,High
+RM1279,36,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.051971337798176725,Medium
+RM1316,36,36-45,Research & Development,Research Scientist,5k-10k,0,0.05866890298133289,Medium
+RM1341,36,36-45,Sales,Sales Executive,5k-10k,0,0.03863907930112909,Low
+RM1348,36,36-45,Human Resources,Human Resources,Upto 5k,0,0.08221971474603146,Medium
+RM1356,36,36-45,Sales,Sales Executive,5k-10k,0,0.07006829229383228,Medium
+RM1384,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.07703943893680043,Medium
+RM1440,36,36-45,Sales,Sales Executive,5k-10k,0,0.04380979959734497,Medium
+RM1441,36,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.016334588817168823,Low
+RM1448,36,36-45,Sales,Sales Executive,5k-10k,0,0.06893979879512602,Medium
+RM1454,36,36-45,Sales,Sales Executive,5k-10k,0,0.06175000602109654,Medium
+RM1466,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.029239684205146287,Low
+RM1466,36,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.026547376512838596,Low
+RM003,37,36-45,Research & Development,Laboratory Technician,Upto 5k,1,0.7332320709767518,High
+RM048,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.10201429057479626,Medium
+RM060,37,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.028975663065793706,Low
+RM079,37,36-45,Research & Development,Research Director,10k-15k,0,0.045227278035234235,Medium
+RM101,37,36-45,Human Resources,Human Resources,Upto 5k,1,0.743807122956201,High
+RM105,37,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.0754233879517939,Medium
+RM116,37,36-45,Sales,Sales Executive,5k-10k,0,0.01920116798759648,Low
+RM196,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.1136708281543571,Medium
+RM223,37,36-45,Research & Development,Research Director,10k-15k,0,0.026076035456953407,Low
+RM227,37,36-45,Sales,Sales Representative,Upto 5k,0,0.08714804572389488,Medium
+RM249,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.06473878795789047,Medium
+RM251,37,36-45,Research & Development,Manufacturing Director,10k-15k,1,0.5574367613712612,High
+RM274,37,36-45,Sales,Sales Executive,5k-10k,0,0.02916168707277702,Low
+RM276,37,36-45,Research & Development,Research Director,10k-15k,0,0.04447443512006547,Medium
+RM286,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.0321365112117177,Low
+RM295,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.16711419730176733,High
+RM341,37,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.01942040156468093,Low
+RM354,37,36-45,Research & Development,Research Scientist,5k-10k,0,0.047253671565680146,Medium
+RM365,37,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.03509790133489812,Low
+RM387,37,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.04719066038957523,Medium
+RM390,37,36-45,Research & Development,Manufacturing Director,Upto 5k,0,0.06925082419051036,Medium
+RM399,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.09200464974150015,Medium
+RM465,37,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.011336916343437533,Low
+RM468,37,36-45,Sales,Sales Executive,5k-10k,0,0.0671713633070972,Medium
+RM473,37,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.01622314388612641,Low
+RM487,37,36-45,Sales,Sales Executive,5k-10k,0,0.07328728225853728,Medium
+RM507,37,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.013757812275807406,Low
+RM523,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.08558462940347765,Medium
+RM578,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.13617972603676556,High
+RM629,37,36-45,Sales,Sales Executive,5k-10k,0,0.054269838725846016,Medium
+RM649,37,36-45,Sales,Sales Representative,Upto 5k,0,0.082220515201199,Medium
+RM653,37,36-45,Sales,Sales Executive,5k-10k,0,0.19237642002882466,High
+RM696,37,36-45,Sales,Sales Executive,10k-15k,1,0.6022644861665932,High
+RM745,37,36-45,Research & Development,Healthcare Representative,Upto 5k,1,0.7435780369943675,High
+RM768,37,36-45,Research & Development,Healthcare Representative,Upto 5k,0,0.051618336515681616,Medium
+RM796,37,36-45,Sales,Sales Executive,5k-10k,0,0.08019585304704101,Medium
+RM833,37,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.034608317465322114,Low
+RM856,37,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.009628812195511696,Low
+RM990,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.13751651939881449,High
+RM1002,37,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.09512308209741148,Medium
+RM1023,37,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.055900870350927064,Medium
+RM1090,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.0502849307642721,Medium
+RM1159,37,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.03072320806793771,Low
+RM1164,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.06942805015993321,Medium
+RM1212,37,36-45,Sales,Sales Executive,5k-10k,0,0.06846130993712941,Medium
+RM1277,37,36-45,Sales,Sales Executive,Upto 5k,0,0.03219397777188411,Low
+RM1281,37,36-45,Human Resources,Human Resources,Upto 5k,0,0.058778387347085105,Medium
+RM1292,37,36-45,Research & Development,Manufacturing Director,Upto 5k,1,0.37932511104622046,High
+RM1345,37,36-45,Research & Development,Research Scientist,Upto 5k,0,0.02929958200713755,Low
+RM1433,37,36-45,Research & Development,Research Director,10k-15k,0,0.01898730121221791,Low
+RM009,38,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.043354133695159634,Medium
+RM020,38,36-45,Research & Development,Research Scientist,Upto 5k,0,0.08736053780973645,Medium
+RM062,38,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.09122750975262729,Medium
+RM084,38,36-45,Research & Development,Research Scientist,5k-10k,0,0.04520352276881726,Medium
+RM143,38,36-45,Research & Development,Research Scientist,Upto 5k,0,0.07696578446347108,Medium
+RM169,38,36-45,Sales,Sales Executive,5k-10k,0,0.053617754420189796,Medium
+RM180,38,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.07840427854947198,Medium
+RM199,38,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.06458447050060245,Medium
+RM200,38,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.011735865004888052,Low
+RM205,38,36-45,Research & Development,Healthcare Representative,5k-10k,1,0.7519371460105819,High
+RM224,38,36-45,Sales,Sales Executive,10k-15k,0,0.06815294808719884,Medium
+RM262,38,36-45,Sales,Sales Executive,5k-10k,0,0.011068078655415805,Low
+RM278,38,36-45,Sales,Sales Executive,5k-10k,0,0.037157224141953694,Low
+RM288,38,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.034750924186171595,Low
+RM308,38,36-45,Research & Development,Research Director,10k-15k,0,0.0206833509563691,Low
+RM342,38,36-45,Research & Development,Research Director,10k-15k,0,0.03479468757887768,Low
+RM417,38,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.2222292129153356,High
+RM472,38,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.021317985447847798,Low
+RM491,38,36-45,Research & Development,Research Scientist,Upto 5k,0,0.07527488054057889,Medium
+RM519,38,36-45,Sales,Sales Executive,Upto 5k,0,0.06334450119425653,Medium
+RM530,38,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.01485055075111982,Low
+RM543,38,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.09578493050461033,Medium
+RM560,38,36-45,Research & Development,Research Scientist,Upto 5k,0,0.18509022226232297,High
+RM579,38,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.06172815809529187,Medium
+RM606,38,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.01879492507221071,Low
+RM643,38,36-45,Sales,Sales Representative,Upto 5k,0,0.04195559448098237,Medium
+RM682,38,36-45,Research & Development,Research Director,10k-15k,0,0.014848720016995675,Low
+RM704,38,36-45,Sales,Sales Executive,5k-10k,0,0.15955940547027106,High
+RM723,38,36-45,Research & Development,Research Scientist,Upto 5k,0,0.06574393093688662,Medium
+RM748,38,36-45,Sales,Sales Executive,5k-10k,0,0.1672788322011446,High
+RM766,38,36-45,Research & Development,Research Scientist,Upto 5k,0,0.035835718039711646,Low
+RM785,38,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.02846673053913411,Low
+RM808,38,36-45,Sales,Sales Executive,5k-10k,0,0.02774177362099144,Low
+RM812,38,36-45,Sales,Sales Executive,5k-10k,0,0.12226792671819814,Medium
+RM827,38,36-45,Human Resources,Human Resources,Upto 5k,0,0.058374942124425504,Medium
+RM964,38,36-45,Sales,Sales Executive,5k-10k,0,0.03796297986907207,Low
+RM983,38,36-45,Research & Development,Research Scientist,Upto 5k,0,0.070631324772048,Medium
+RM1108,38,36-45,Human Resources,Human Resources,5k-10k,0,0.03708426536788104,Low
+RM1113,38,36-45,Research & Development,Manufacturing Director,Upto 5k,1,0.2311261578999516,High
+RM1120,38,36-45,Sales,Sales Executive,5k-10k,0,0.06254337124816103,Medium
+RM1121,38,36-45,Sales,Sales Executive,Upto 5k,0,0.06546982012554223,Medium
+RM1162,38,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.05138563502294728,Medium
+RM1188,38,36-45,Research & Development,Research Scientist,Upto 5k,0,0.03496959261484753,Low
+RM1194,38,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.05702291377265548,Medium
+RM1203,38,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.08657542270064468,Medium
+RM1257,38,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.047997487511990365,Medium
+RM1262,38,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.07281970938212798,Medium
+RM1273,38,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.0294769394509732,Low
+RM1290,38,36-45,Human Resources,Human Resources,Upto 5k,0,0.06487854332523091,Medium
+RM1309,38,36-45,Sales,Sales Representative,5k-10k,0,0.09325834364654483,Medium
+RM1374,38,36-45,Research & Development,Research Scientist,Upto 5k,0,0.06692355860316673,Medium
+RM1377,38,36-45,Research & Development,Research Scientist,Upto 5k,0,0.04185254277265402,Medium
+RM1392,38,36-45,Sales,Sales Representative,Upto 5k,0,0.11670158748643245,Medium
+RM1401,38,36-45,Human Resources,Human Resources,Upto 5k,0,0.08597250024732102,Medium
+RM1417,38,36-45,Sales,Sales Executive,Upto 5k,0,0.015064896275955475,Low
+RM1419,38,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.03817491652994603,Low
+RM1431,38,36-45,Research & Development,Research Director,10k-15k,0,0.02097251181531169,Low
+RM1452,38,36-45,Sales,Sales Executive,5k-10k,0,0.05069704211652002,Medium
+RM034,39,36-45,Sales,Sales Representative,Upto 5k,1,0.6923917266377596,High
+RM138,39,36-45,Sales,Sales Executive,5k-10k,0,0.03914602230800053,Medium
+RM241,39,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.05220823103134373,Medium
+RM252,39,36-45,Research & Development,Healthcare Representative,10k-15k,0,0.0821800768486882,Medium
+RM305,39,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.026742459133924354,Low
+RM315,39,36-45,Research & Development,Manager,15k+,0,0.06407798443039908,Medium
+RM327,39,36-45,Research & Development,Manager,15k+,0,0.015972211128650545,Low
+RM328,39,36-45,Sales,Sales Executive,5k-10k,1,0.6343524217180717,High
+RM401,39,36-45,Research & Development,Manager,15k+,0,0.023722807866798173,Low
+RM450,39,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.05670854091132228,Medium
+RM527,39,36-45,Research & Development,Healthcare Representative,Upto 5k,0,0.05380388800861674,Medium
+RM552,39,36-45,Human Resources,Human Resources,5k-10k,0,0.040291007125377885,Medium
+RM655,39,36-45,Human Resources,Human Resources,5k-10k,0,0.021588134120502436,Low
+RM670,39,36-45,Research & Development,Laboratory Technician,Upto 5k,1,0.744411866642809,High
+RM706,39,36-45,Sales,Sales Executive,5k-10k,0,0.05749870168430608,Medium
+RM739,39,36-45,Research & Development,Manufacturing Director,10k-15k,0,0.030097681447648846,Low
+RM754,39,36-45,Research & Development,Manufacturing Director,10k-15k,0,0.03971068318573855,Medium
+RM814,39,36-45,Research & Development,Healthcare Representative,10k-15k,1,0.4717675977178836,High
+RM817,39,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.05078675436807895,Medium
+RM938,39,36-45,Research & Development,Manager,15k+,0,0.052447653104526995,Medium
+RM941,39,36-45,Research & Development,Research Scientist,Upto 5k,1,0.39528624117986483,High
+RM950,39,36-45,Research & Development,Manufacturing Director,Upto 5k,0,0.0589705022298714,Medium
+RM987,39,36-45,Sales,Sales Executive,5k-10k,0,0.10132576264670169,Medium
+RM993,39,36-45,Research & Development,Healthcare Representative,10k-15k,0,0.044536932099399545,Medium
+RM1033,39,36-45,Research & Development,Laboratory Technician,Upto 5k,1,0.7702831809500081,High
+RM1080,39,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.020493364545870058,Low
+RM1125,39,36-45,Sales,Sales Executive,5k-10k,0,0.03735686938538767,Low
+RM1149,39,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.03891250542176586,Low
+RM1156,39,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.016871784472439973,Low
+RM1160,39,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.04656422837225396,Medium
+RM1176,39,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.03223105360158218,Low
+RM1241,39,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.008668405242869735,Low
+RM1285,39,36-45,Research & Development,Research Director,10k-15k,0,0.027348770579553306,Low
+RM1293,39,36-45,Sales,Sales Executive,Upto 5k,0,0.031025512943893635,Low
+RM1336,39,36-45,Research & Development,Research Scientist,Upto 5k,0,0.06299628886663736,Medium
+RM1367,39,36-45,Sales,Sales Executive,5k-10k,0,0.07343260920498111,Medium
+RM1373,39,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.042848528606957564,Medium
+RM1404,39,36-45,Sales,Sales Executive,10k-15k,0,0.1020088881777996,Medium
+RM1430,39,36-45,Research & Development,Research Scientist,Upto 5k,0,0.0732348225855933,Medium
+RM1438,39,36-45,Research & Development,Manager,15k+,0,0.025710545920112005,Low
+RM1463,39,36-45,Sales,Sales Executive,10k-15k,0,0.03340598652379216,Low
+RM1467,39,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.01923520597821911,Low
+RM1463,39,36-45,Sales,Sales Executive,10k-15k,0,0.03340598652379216,Low
+RM1467,39,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.017974354483224167,Low
+RM091,40,36-45,Research & Development,Healthcare Representative,10k-15k,0,0.01862316550919325,Low
+RM151,40,36-45,Research & Development,Research Scientist,5k-10k,0,0.03376369553847351,Low
+RM159,40,36-45,Sales,Sales Executive,10k-15k,0,0.07750822840480581,Medium
+RM187,40,36-45,Research & Development,Manager,15k+,0,0.009790787983981043,Low
+RM204,40,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.08573450009142952,Medium
+RM209,40,36-45,Research & Development,Healthcare Representative,Upto 5k,0,0.06463918678487189,Medium
+RM244,40,36-45,Research & Development,Research Scientist,Upto 5k,0,0.0328763191490728,Low
+RM258,40,36-45,Research & Development,Research Director,15k+,0,0.026210750271070032,Low
+RM336,40,36-45,Sales,Sales Executive,5k-10k,0,0.10685095121375103,Medium
+RM362,40,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.06331961297981914,Medium
+RM369,40,36-45,Sales,Sales Executive,5k-10k,1,0.5587404078433011,High
+RM388,40,36-45,Sales,Sales Executive,5k-10k,0,0.05057576852287637,Medium
+RM392,40,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.0427248611473583,Medium
+RM418,40,36-45,Sales,Manager,15k+,0,0.01638678041880923,Low
+RM449,40,36-45,Research & Development,Manufacturing Director,10k-15k,0,0.008453490532269459,Low
+RM459,40,36-45,Sales,Sales Executive,10k-15k,0,0.0826043995615377,Medium
+RM534,40,36-45,Sales,Sales Executive,10k-15k,0,0.07695785559577983,Medium
+RM554,40,36-45,Research & Development,Research Scientist,Upto 5k,0,0.1344186333203493,High
+RM583,40,36-45,Research & Development,Healthcare Representative,Upto 5k,0,0.016712027155384127,Low
+RM602,40,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.07834708207399835,Medium
+RM685,40,36-45,Sales,Sales Executive,5k-10k,0,0.10504603059262903,Medium
+RM692,40,36-45,Research & Development,Research Scientist,Upto 5k,0,0.1736738740206664,High
+RM707,40,36-45,Sales,Sales Executive,10k-15k,1,0.7171306691306691,High
+RM769,40,36-45,Sales,Sales Executive,5k-10k,0,0.049419655472521,Medium
+RM786,40,36-45,Research & Development,Healthcare Representative,10k-15k,0,0.07474464779851032,Medium
+RM815,40,36-45,Research & Development,Research Director,15k+,0,0.02868512688850451,Low
+RM838,40,36-45,Research & Development,Research Director,10k-15k,0,0.009037337236668126,Low
+RM846,40,36-45,Research & Development,Research Scientist,Upto 5k,0,0.11673800761929726,Medium
+RM867,40,36-45,Sales,Sales Executive,Upto 5k,0,0.05638373895494341,Medium
+RM885,40,36-45,Sales,Sales Executive,5k-10k,0,0.09832417900466811,Medium
+RM947,40,36-45,Sales,Sales Executive,5k-10k,1,0.6677478696096967,High
+RM958,40,36-45,Research & Development,Research Scientist,Upto 5k,0,0.06427862621042918,Medium
+RM960,40,36-45,Research & Development,Research Scientist,Upto 5k,0,0.04601232635184964,Medium
+RM968,40,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.03560595250920396,Low
+RM979,40,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.04988256219267803,Medium
+RM1030,40,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.01783509997859787,Low
+RM1041,40,36-45,Research & Development,Research Director,10k-15k,0,0.04085892027316942,Medium
+RM1046,40,36-45,Research & Development,Research Scientist,Upto 5k,0,0.03990078787674448,Medium
+RM1084,40,36-45,Research & Development,Laboratory Technician,Upto 5k,1,0.617229705861777,High
+RM1095,40,36-45,Sales,Sales Executive,5k-10k,0,0.07126014776179702,Medium
+RM1097,40,36-45,Human Resources,Manager,15k+,0,0.052054089556613684,Medium
+RM1099,40,36-45,Research & Development,Healthcare Representative,Upto 5k,0,0.05761435362699514,Medium
+RM1133,40,36-45,Sales,Sales Executive,Upto 5k,0,0.037687249834325844,Low
+RM1157,40,36-45,Research & Development,Manufacturing Director,10k-15k,0,0.08402572966077258,Medium
+RM1165,40,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.0643109322088564,Medium
+RM1172,40,36-45,Research & Development,Laboratory Technician,Upto 5k,1,0.6836308849270543,High
+RM1230,40,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.06063353975939027,Medium
+RM1243,40,36-45,Sales,Manager,15k+,0,0.07613122754587172,Medium
+RM1287,40,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.06415300187973726,Medium
+RM1300,40,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.010629891877415577,Low
+RM1305,40,36-45,Research & Development,Healthcare Representative,Upto 5k,0,0.03197439182297862,Low
+RM1349,40,36-45,Research & Development,Manager,15k+,0,0.02596888213427386,Low
+RM1410,40,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.036278987270196045,Low
+RM1411,40,36-45,Sales,Sales Executive,5k-10k,0,0.021105920390867627,Low
+RM1428,40,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.1246793586575102,Medium
+RM1456,40,36-45,Research & Development,Research Scientist,Upto 5k,0,0.06964154564666801,Medium
+RM1458,40,36-45,Research & Development,Research Scientist,Upto 5k,0,0.04594248786607309,Medium
+RM001,41,36-45,Sales,Sales Executive,5k-10k,1,0.6333399704797257,High
+RM046,41,36-45,Research & Development,Research Director,15k+,1,0.51545187651925,High
+RM134,41,36-45,Sales,Sales Executive,5k-10k,0,0.06645370156907253,Medium
+RM148,41,36-45,Research & Development,Manager,15k+,0,0.01519470544972141,Low
+RM149,41,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.03898653192970635,Medium
+RM167,41,36-45,Research & Development,Research Scientist,Upto 5k,0,0.07425389813315668,Medium
+RM183,41,36-45,Sales,Sales Representative,Upto 5k,1,0.6351812570891318,High
+RM216,41,36-45,Sales,Manager,10k-15k,0,0.07012290588893949,Medium
+RM243,41,36-45,Research & Development,Research Scientist,Upto 5k,0,0.059337672313600216,Medium
+RM301,41,36-45,Sales,Manager,15k+,0,0.023730234365000057,Low
+RM347,41,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.060948109274903975,Medium
+RM367,41,36-45,Sales,Sales Executive,5k-10k,1,0.31913333909767366,High
+RM404,41,36-45,Sales,Sales Executive,5k-10k,0,0.025684352358946415,Low
+RM447,41,36-45,Sales,Sales Executive,5k-10k,0,0.030013311934445577,Low
+RM460,41,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.07038208914152688,Medium
+RM467,41,36-45,Sales,Manager,15k+,0,0.030132496451214116,Low
+RM536,41,36-45,Human Resources,Manager,15k+,0,0.030223411549054793,Low
+RM539,41,36-45,Human Resources,Manager,15k+,0,0.0118471131368606,Low
+RM668,41,36-45,Research & Development,Laboratory Technician,Upto 5k,1,0.5781269922839006,High
+RM687,41,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.10422948709810574,Medium
+RM717,41,36-45,Research & Development,Research Director,15k+,0,0.03224667890964786,Low
+RM738,41,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.05151403692475178,Medium
+RM747,41,36-45,Research & Development,Research Director,15k+,0,0.09098855118190201,Medium
+RM784,41,36-45,Research & Development,Research Scientist,Upto 5k,0,0.01930793068523652,Low
+RM831,41,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.08964270565367513,Medium
+RM865,41,36-45,Research & Development,Research Scientist,Upto 5k,1,0.7282091942023803,High
+RM952,41,36-45,Sales,Sales Executive,5k-10k,0,0.07552193458808902,Medium
+RM961,41,36-45,Sales,Sales Executive,Upto 5k,0,0.028686001463871954,Low
+RM989,41,36-45,Research & Development,Research Scientist,5k-10k,0,0.070769341158755,Medium
+RM1029,41,36-45,Research & Development,Research Scientist,Upto 5k,0,0.1820019527432518,High
+RM1197,41,36-45,Sales,Sales Executive,5k-10k,0,0.16649409159862663,High
+RM1219,41,36-45,Sales,Sales Executive,5k-10k,0,0.04171720415018488,Medium
+RM1229,41,36-45,Human Resources,Human Resources,5k-10k,0,0.0575604220431119,Medium
+RM1267,41,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.058981986793514816,Medium
+RM1295,41,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.07006393747850549,Medium
+RM1296,41,36-45,Sales,Sales Executive,10k-15k,0,0.038508352284987425,Low
+RM1357,41,36-45,Sales,Sales Executive,Upto 5k,0,0.07705835972751642,Medium
+RM1421,41,36-45,Research & Development,Research Scientist,Upto 5k,0,0.02410139215659175,Low
+RM1446,41,36-45,Research & Development,Manufacturing Director,10k-15k,0,0.020166868396179947,Low
+RM1449,41,36-45,Sales,Sales Executive,5k-10k,0,0.03291226184204449,Low
+RM028,42,36-45,Sales,Sales Executive,5k-10k,0,0.02314263080135694,Low
+RM198,42,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.023919110879469043,Low
+RM232,42,36-45,Research & Development,Manager,15k+,0,0.05677514121026697,Medium
+RM254,42,36-45,Research & Development,Research Scientist,5k-10k,0,0.08885908156644351,Medium
+RM257,42,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.15814402608096362,High
+RM282,42,36-45,Sales,Sales Executive,Upto 5k,0,0.06826963943563405,Medium
+RM296,42,36-45,Sales,Sales Executive,10k-15k,0,0.04478265286487143,Medium
+RM349,42,36-45,Research & Development,Research Director,15k+,0,0.06042057586328207,Medium
+RM351,42,36-45,Human Resources,Human Resources,Upto 5k,0,0.13162919944094922,High
+RM357,42,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.08078718897781222,Medium
+RM389,42,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.028097745535351288,Low
+RM410,42,36-45,Research & Development,Research Scientist,Upto 5k,0,0.045048353308030864,Medium
+RM414,42,36-45,Research & Development,Healthcare Representative,Upto 5k,0,0.0451259267949044,Medium
+RM442,42,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.13091451341313234,High
+RM452,42,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.04036667281379468,Medium
+RM489,42,36-45,Research & Development,Healthcare Representative,Upto 5k,0,0.019333937630328223,Low
+RM548,42,36-45,Research & Development,Research Scientist,Upto 5k,1,0.588789789361441,High
+RM585,42,36-45,Research & Development,Manager,15k+,0,0.02069745272065394,Low
+RM598,42,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.0347785428737459,Low
+RM605,42,36-45,Research & Development,Manufacturing Director,Upto 5k,0,0.04015484317717984,Medium
+RM633,42,36-45,Research & Development,Research Scientist,Upto 5k,0,0.16403595826702155,High
+RM644,42,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.014883746805838292,Low
+RM673,42,36-45,Sales,Sales Executive,5k-10k,0,0.12310803149932155,Medium
+RM742,42,36-45,Sales,Manager,15k+,0,0.05158767424987696,Medium
+RM800,42,36-45,Research & Development,Manager,15k+,0,0.042717118423726,Medium
+RM825,42,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.17236880920592537,High
+RM839,42,36-45,Sales,Sales Executive,10k-15k,1,0.6230086973607918,High
+RM840,42,36-45,Sales,Sales Executive,5k-10k,0,0.10581752922128762,Medium
+RM879,42,36-45,Human Resources,Human Resources,5k-10k,0,0.032294215278263094,Low
+RM888,42,36-45,Research & Development,Research Director,10k-15k,0,0.12699346442716009,Medium
+RM926,42,36-45,Research & Development,Research Scientist,Upto 5k,0,0.20178329804505965,High
+RM955,42,36-45,Research & Development,Manager,15k+,0,0.053796013346121184,Medium
+RM1000,42,36-45,Human Resources,Manager,15k+,0,0.013144871495999825,Low
+RM1051,42,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.04251981306104791,Medium
+RM1089,42,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.04542838717740927,Medium
+RM1094,42,36-45,Research & Development,Healthcare Representative,10k-15k,0,0.051729468804389264,Medium
+RM1130,42,36-45,Research & Development,Manager,15k+,0,0.07861355245401032,Medium
+RM1264,42,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.06226451503390118,Medium
+RM1288,42,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.03318763722236799,Low
+RM1321,42,36-45,Research & Development,Research Scientist,Upto 5k,0,0.01489727997646081,Low
+RM1326,42,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.03860920802567669,Low
+RM1358,42,36-45,Research & Development,Research Director,10k-15k,0,0.01728772880688977,Low
+RM1379,42,36-45,Sales,Sales Executive,5k-10k,0,0.10223797307065591,Medium
+RM1405,42,36-45,Research & Development,Research Scientist,Upto 5k,0,0.04826203095199105,Medium
+RM1420,42,36-45,Research & Development,Research Scientist,5k-10k,0,0.07192583136759541,Medium
+RM1444,42,36-45,Research & Development,Manager,15k+,0,0.037828559416683366,Low
+RM036,43,36-45,Research & Development,Research Scientist,Upto 5k,0,0.017353980998133473,Low
+RM120,43,36-45,Sales,Manager,15k+,0,0.08475384387875855,Medium
+RM131,43,36-45,Research & Development,Research Scientist,Upto 5k,0,0.04535107676373338,Medium
+RM194,43,36-45,Research & Development,Research Scientist,Upto 5k,0,0.03993273880415202,Medium
+RM236,43,36-45,Sales,Manager,15k+,0,0.035107013471555294,Low
+RM316,43,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.054874672315654766,Medium
+RM331,43,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.0137375955864123,Low
+RM334,43,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.07259122177509811,Medium
+RM391,43,36-45,Research & Development,Research Director,10k-15k,0,0.024755369013367633,Low
+RM396,43,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.07469403240845017,Medium
+RM397,43,36-45,Research & Development,Healthcare Representative,Upto 5k,0,0.026090271867877015,Low
+RM490,43,36-45,Research & Development,Research Director,15k+,0,0.044473754815974875,Medium
+RM492,43,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.016874577302636178,Low
+RM549,43,36-45,Sales,Sales Executive,5k-10k,0,0.04732488802743468,Medium
+RM610,43,36-45,Research & Development,Research Director,15k+,0,0.038350432254387196,Low
+RM651,43,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.013393027348399327,Low
+RM662,43,36-45,Research & Development,Manufacturing Director,Upto 5k,0,0.0562101885733328,Medium
+RM776,43,36-45,Sales,Sales Executive,10k-15k,0,0.05312793927633019,Medium
+RM813,43,36-45,Research & Development,Manufacturing Director,10k-15k,0,0.05520092083828992,Medium
+RM850,43,36-45,Sales,Sales Executive,5k-10k,1,0.5057306015534684,High
+RM899,43,36-45,Research & Development,Research Director,15k+,0,0.011972361322340698,Low
+RM927,43,36-45,Sales,Sales Executive,10k-15k,0,0.08265606421016627,Medium
+RM996,43,36-45,Research & Development,Research Scientist,Upto 5k,0,0.07922324003013946,Medium
+RM1134,43,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.057931643521698904,Medium
+RM1186,43,36-45,Research & Development,Research Director,15k+,0,0.023591107662582253,Low
+RM1217,43,36-45,Sales,Sales Executive,5k-10k,0,0.030385160021839882,Low
+RM1263,43,36-45,Research & Development,Research Scientist,Upto 5k,1,0.726325115180575,High
+RM1270,43,36-45,Human Resources,Human Resources,Upto 5k,0,0.05315418923462655,Medium
+RM1294,43,36-45,Research & Development,Research Scientist,Upto 5k,0,0.06089959433187349,Medium
+RM1317,43,36-45,Sales,Sales Executive,5k-10k,0,0.067817575968809,Medium
+RM1331,43,36-45,Research & Development,Manager,15k+,0,0.036145137167316814,Low
+RM1400,43,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.016579284774466314,Low
+RM029,44,36-45,Research & Development,Healthcare Representative,10k-15k,0,0.062665150394391,Medium
+RM032,44,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.02414883569853936,Low
+RM053,44,36-45,Sales,Sales Executive,5k-10k,0,0.11687840044401397,Medium
+RM100,44,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.08139667395698105,Medium
+RM287,44,36-45,Research & Development,Laboratory Technician,Upto 5k,1,0.715977881805876,High
+RM494,44,36-45,Human Resources,Human Resources,5k-10k,0,0.052792867757191185,Medium
+RM498,44,36-45,Research & Development,Manager,15k+,0,0.02952967584719043,Low
+RM544,44,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.14360060359240887,High
+RM618,44,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.035027612400306884,Low
+RM632,44,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.09495720847482401,Medium
+RM659,44,36-45,Research & Development,Research Scientist,Upto 5k,0,0.21218401886878918,High
+RM751,44,36-45,Sales,Sales Executive,10k-15k,0,0.07513881137432295,Medium
+RM790,44,36-45,Human Resources,Human Resources,10k-15k,1,0.5576931950756238,High
+RM858,44,36-45,Research & Development,Research Scientist,Upto 5k,1,0.4363417356784687,High
+RM863,44,36-45,Research & Development,Research Scientist,Upto 5k,0,0.15972708480720185,High
+RM876,44,36-45,Research & Development,Research Scientist,Upto 5k,0,0.06956080486292723,Medium
+RM892,44,36-45,Research & Development,Research Scientist,Upto 5k,0,0.05147695233751194,Medium
+RM908,44,36-45,Sales,Manager,15k+,0,0.03168767801148698,Low
+RM923,44,36-45,Research & Development,Manager,15k+,0,0.024386841557339473,Low
+RM929,44,36-45,Research & Development,Healthcare Representative,5k-10k,1,0.21474129727946292,High
+RM954,44,36-45,Research & Development,Laboratory Technician,Upto 5k,1,0.39738078270873517,High
+RM1043,44,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.05367470151765961,Medium
+RM1047,44,36-45,Research & Development,Research Scientist,Upto 5k,0,0.09362558799855378,Medium
+RM1052,44,36-45,Sales,Sales Executive,Upto 5k,0,0.08948250380747394,Medium
+RM1063,44,36-45,Research & Development,Manufacturing Director,10k-15k,0,0.07528347096200529,Medium
+RM1079,44,36-45,Research & Development,Research Director,15k+,0,0.037392539806953874,Low
+RM1141,44,36-45,Research & Development,Research Director,15k+,0,0.034295294951747324,Low
+RM1166,44,36-45,Human Resources,Human Resources,5k-10k,0,0.05345839367387081,Medium
+RM1201,44,36-45,Human Resources,Human Resources,Upto 5k,0,0.09335175926526572,Medium
+RM1215,44,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.04599320142914919,Medium
+RM1280,44,36-45,Research & Development,Research Scientist,Upto 5k,1,0.5899775022503125,High
+RM1353,44,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.013161324227033542,Low
+RM1436,44,36-45,Research & Development,Research Scientist,Upto 5k,0,0.16908733811791435,High
+RM068,45,36-45,Research & Development,Research Scientist,5k-10k,0,0.02773652067447828,Low
+RM078,45,36-45,Research & Development,Research Director,10k-15k,0,0.0552593845554492,Medium
+RM142,45,36-45,Research & Development,Research Scientist,Upto 5k,0,0.07464427023706749,Medium
+RM154,45,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.09016843531020513,Medium
+RM175,45,36-45,Sales,Sales Executive,5k-10k,0,0.043302885692028864,Medium
+RM195,45,36-45,Research & Development,Manager,15k+,0,0.02998059278827338,Low
+RM219,45,36-45,Sales,Sales Executive,5k-10k,0,0.06345827536548775,Medium
+RM245,45,36-45,Research & Development,Manager,15k+,0,0.06328936672563942,Medium
+RM250,45,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.011017059720883748,Low
+RM269,45,36-45,Research & Development,Healthcare Representative,10k-15k,0,0.05029663459549396,Medium
+RM312,45,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.037003020547603654,Low
+RM335,45,36-45,Research & Development,Research Scientist,Upto 5k,0,0.028408999987461582,Low
+RM408,45,36-45,Research & Development,Research Scientist,Upto 5k,0,0.0727793896950668,Medium
+RM453,45,36-45,Sales,Sales Executive,Upto 5k,0,0.016435448382086337,Low
+RM505,45,36-45,Sales,Sales Executive,Upto 5k,1,0.6149059262355572,High
+RM565,45,36-45,Sales,Sales Representative,5k-10k,0,0.0826420178389434,Medium
+RM604,45,36-45,Research & Development,Research Scientist,Upto 5k,0,0.16162691221137634,High
+RM626,45,36-45,Sales,Sales Executive,10k-15k,0,0.04610100809162643,Medium
+RM697,45,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.02386540231951368,Low
+RM714,45,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.016672311785586286,Low
+RM719,45,36-45,Research & Development,Laboratory Technician,Upto 5k,0,0.047060044207704065,Medium
+RM756,45,36-45,Sales,Manager,15k+,0,0.023736223669054413,Low
+RM760,45,36-45,Human Resources,Human Resources,Upto 5k,0,0.10320377499196601,Medium
+RM806,45,36-45,Sales,Sales Executive,5k-10k,0,0.01598690641185979,Low
+RM855,45,36-45,Research & Development,Research Scientist,Upto 5k,0,0.09351228747370677,Medium
+RM914,45,36-45,Sales,Manager,15k+,1,0.5925700448178031,High
+RM937,45,36-45,Research & Development,Manager,15k+,0,0.03886796610760387,Low
+RM1035,45,36-45,Research & Development,Healthcare Representative,10k-15k,0,0.055746015521985076,Medium
+RM1038,45,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.12496034268870669,Medium
+RM1093,45,36-45,Research & Development,Research Scientist,Upto 5k,0,0.04684610178522882,Medium
+RM1100,45,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.044065096506405006,Medium
+RM1143,45,36-45,Research & Development,Laboratory Technician,5k-10k,0,0.064195252494999,Medium
+RM1144,45,36-45,Sales,Sales Executive,Upto 5k,0,0.07054855860915411,Medium
+RM1161,45,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.019389972931947497,Low
+RM1222,45,36-45,Research & Development,Healthcare Representative,10k-15k,0,0.03289569564987676,Low
+RM1226,45,36-45,Research & Development,Research Director,15k+,0,0.01571720172569721,Low
+RM1244,45,36-45,Human Resources,Human Resources,5k-10k,0,0.02921658864451334,Low
+RM1315,45,36-45,Sales,Sales Executive,5k-10k,0,0.03358521926654028,Low
+RM1347,45,36-45,Research & Development,Manufacturing Director,5k-10k,0,0.03703215449158758,Low
+RM1363,45,36-45,Research & Development,Healthcare Representative,5k-10k,0,0.01193885802593268,Low
+RM1455,45,36-45,Sales,Sales Executive,Upto 5k,0,0.0963227299364935,Medium
+RM030,46,46-55,Sales,Manager,15k+,0,0.02675513856597842,Low
+RM049,46,46-55,Sales,Sales Executive,5k-10k,0,0.12317545702711233,Medium
+RM080,46,46-55,Human Resources,Human Resources,5k-10k,0,0.08363540242094514,Medium
+RM090,46,46-55,Sales,Sales Executive,5k-10k,1,0.3618257200436167,High
+RM094,46,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.02783950418894483,Low
+RM179,46,46-55,Sales,Sales Executive,10k-15k,0,0.1388045162875266,High
+RM210,46,46-55,Research & Development,Healthcare Representative,5k-10k,0,0.029242683447840544,Low
+RM264,46,46-55,Sales,Manager,15k+,0,0.05650338818030849,Medium
+RM366,46,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.022861369557312782,Low
+RM413,46,46-55,Research & Development,Manufacturing Director,Upto 5k,0,0.032905517291111186,Low
+RM430,46,46-55,Research & Development,Research Director,15k+,0,0.03976642803509988,Medium
+RM434,46,46-55,Sales,Sales Executive,5k-10k,0,0.056909744177695884,Medium
+RM466,46,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.0628926769093712,Medium
+RM724,46,46-55,Research & Development,Manufacturing Director,10k-15k,0,0.025919500470314424,Low
+RM771,46,46-55,Research & Development,Research Director,15k+,0,0.036778784869888545,Low
+RM779,46,46-55,Research & Development,Research Scientist,Upto 5k,0,0.06809104852983003,Medium
+RM811,46,46-55,Sales,Manager,15k+,0,0.02979747628826863,Low
+RM862,46,46-55,Sales,Manager,15k+,0,0.05118025730559173,Medium
+RM870,46,46-55,Research & Development,Research Director,15k+,0,0.028226048500602487,Low
+RM878,46,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.07221249484083903,Medium
+RM917,46,46-55,Sales,Manager,15k+,0,0.015889789264633466,Low
+RM944,46,46-55,Human Resources,Human Resources,Upto 5k,0,0.11063745771740602,Medium
+RM1032,46,46-55,Sales,Sales Executive,10k-15k,1,0.43868410761971643,High
+RM1081,46,46-55,Sales,Manager,15k+,0,0.03188740746128396,Low
+RM1136,46,46-55,Sales,Manager,15k+,0,0.08530671349169267,Medium
+RM1232,46,46-55,Research & Development,Healthcare Representative,5k-10k,0,0.02069452177058612,Low
+RM1236,46,46-55,Sales,Sales Executive,10k-15k,0,0.06860396299487494,Medium
+RM1278,46,46-55,Research & Development,Research Director,15k+,0,0.01986196539469499,Low
+RM1286,46,46-55,Sales,Sales Executive,5k-10k,0,0.2035089622036191,High
+RM1299,46,46-55,Research & Development,Healthcare Representative,5k-10k,1,0.34104619496185307,High
+RM1323,46,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.03679990829289808,Low
+RM1328,46,46-55,Sales,Sales Executive,10k-15k,0,0.06738177858141874,Medium
+RM1334,46,46-55,Sales,Sales Executive,5k-10k,1,0.35022440560484275,High
+RM272,47,46-55,Research & Development,Manager,10k-15k,1,0.5102521485382936,High
+RM330,47,46-55,Research & Development,Research Director,15k+,0,0.03246178064849742,Low
+RM348,47,46-55,Sales,Sales Representative,Upto 5k,0,0.11814274744255995,Medium
+RM429,47,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.045770472041049094,Medium
+RM533,47,46-55,Sales,Sales Executive,Upto 5k,0,0.07898498948073941,Medium
+RM545,47,46-55,Sales,Sales Executive,10k-15k,0,0.06691270519624602,Medium
+RM567,47,46-55,Sales,Sales Executive,5k-10k,1,0.5700882066949292,High
+RM593,47,46-55,Research & Development,Manager,15k+,0,0.0346151125316738,Low
+RM652,47,46-55,Sales,Sales Executive,Upto 5k,0,0.06709609591891219,Medium
+RM666,47,46-55,Sales,Sales Representative,Upto 5k,0,0.14535287685643877,High
+RM708,47,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.030308845657384054,Low
+RM720,47,46-55,Sales,Sales Executive,Upto 5k,0,0.10251172284462777,Medium
+RM1021,47,46-55,Research & Development,Research Scientist,Upto 5k,0,0.060145954571894984,Medium
+RM1025,47,46-55,Research & Development,Research Director,15k+,0,0.009631392442262174,Low
+RM1068,47,46-55,Sales,Sales Executive,Upto 5k,0,0.09783196278033451,Medium
+RM1155,47,46-55,Human Resources,Manager,15k+,0,0.051785304185855675,Medium
+RM1195,47,46-55,Sales,Manager,15k+,0,0.019044663748572964,Low
+RM1224,47,46-55,Sales,Sales Executive,10k-15k,1,0.6693154361194753,High
+RM1235,47,46-55,Sales,Sales Executive,Upto 5k,0,0.1168259010506999,Medium
+RM1304,47,46-55,Research & Development,Manufacturing Director,10k-15k,0,0.06982827929891951,Medium
+RM1322,47,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.08304169087140888,Medium
+RM1371,47,46-55,Research & Development,Research Scientist,5k-10k,0,0.04264352445885944,Medium
+RM1415,47,46-55,Research & Development,Healthcare Representative,5k-10k,0,0.10293259341571032,Medium
+RM1422,47,46-55,Research & Development,Research Director,10k-15k,0,0.03470503117375562,Low
+RM051,48,46-55,Research & Development,Laboratory Technician,5k-10k,1,0.6523355398133966,High
+RM353,48,46-55,Sales,Manager,10k-15k,0,0.07938373831191167,Medium
+RM445,48,46-55,Sales,Sales Executive,Upto 5k,0,0.021617785912842868,Low
+RM493,48,46-55,Research & Development,Manager,15k+,0,0.029252161827100637,Low
+RM521,48,46-55,Sales,Sales Executive,5k-10k,0,0.0633030733348914,Medium
+RM679,48,46-55,Research & Development,Research Scientist,Upto 5k,0,0.08322400464652736,Medium
+RM736,48,46-55,Research & Development,Healthcare Representative,Upto 5k,0,0.05224808330293091,Medium
+RM737,48,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.042523445425932616,Medium
+RM805,48,46-55,Research & Development,Manager,15k+,0,0.029304650467009898,Low
+RM902,48,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.14968241732810889,High
+RM905,48,46-55,Research & Development,Research Director,15k+,0,0.020180467289666586,Low
+RM970,48,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.02440462171890883,Low
+RM1039,48,46-55,Sales,Sales Executive,5k-10k,0,0.09343974322194674,Medium
+RM1104,48,46-55,Sales,Sales Executive,5k-10k,0,0.07251236734503938,Medium
+RM1115,48,46-55,Research & Development,Research Scientist,Upto 5k,0,0.09829234082607902,Medium
+RM1167,48,46-55,Research & Development,Manager,15k+,0,0.009361433705702787,Low
+RM1205,48,46-55,Sales,Sales Representative,Upto 5k,1,0.5657052481347324,High
+RM1332,48,46-55,Research & Development,Research Director,15k+,0,0.017889494092360604,Low
+RM1352,48,46-55,Research & Development,Manager,15k+,0,0.036661468143100284,Low
+RM002,49,46-55,Research & Development,Research Scientist,5k-10k,0,0.03672292903272569,Low
+RM130,49,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.05586886481711642,Medium
+RM202,49,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.07647759579332679,Medium
+RM291,49,46-55,Research & Development,Research Director,15k+,0,0.07285922762791351,Medium
+RM317,49,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.07790757442547439,Medium
+RM376,49,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.018324374806845237,Low
+RM474,49,46-55,Research & Development,Research Director,15k+,0,0.0334829673687531,Low
+RM608,49,46-55,Sales,Sales Executive,5k-10k,1,0.3790238333936701,High
+RM640,49,46-55,Research & Development,Research Scientist,Upto 5k,0,0.04536955620738217,Medium
+RM678,49,46-55,Research & Development,Laboratory Technician,5k-10k,0,0.05806787500793971,Medium
+RM822,49,46-55,Sales,Sales Executive,10k-15k,0,0.08306281375590069,Medium
+RM900,49,46-55,Research & Development,Manager,15k+,0,0.08633441202281557,Medium
+RM1007,49,46-55,Research & Development,Laboratory Technician,Upto 5k,1,0.5724503156854981,High
+RM1045,49,46-55,Research & Development,Healthcare Representative,5k-10k,0,0.06317594910496713,Medium
+RM1055,49,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.01355620908297751,Low
+RM1072,49,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.06771159355941354,Medium
+RM1148,49,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.042660148112580794,Medium
+RM1177,49,46-55,Research & Development,Research Director,15k+,0,0.01608037801655751,Low
+RM1182,49,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.017496533295545114,Low
+RM1193,49,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.17419604024245544,High
+RM1196,49,46-55,Research & Development,Manager,15k+,0,0.03874013792621588,Low
+RM1255,49,46-55,Sales,Sales Executive,Upto 5k,0,0.04303022850781898,Medium
+RM1378,49,46-55,Research & Development,Research Director,15k+,0,0.012285930999267164,Low
+RM1469,49,46-55,Sales,Sales Executive,5k-10k,0,0.036052635415107635,Low
+RM1469,49,46-55,Sales,Sales Executive,5k-10k,0,0.036052635415107635,Low
+RM037,50,46-55,Sales,Sales Representative,Upto 5k,1,0.6652874569785103,High
+RM063,50,46-55,Research & Development,Research Director,15k+,0,0.04902268112131068,Medium
+RM107,50,46-55,Research & Development,Research Director,15k+,0,0.07219733666403616,Medium
+RM132,50,46-55,Sales,Sales Executive,5k-10k,0,0.08277057538503632,Medium
+RM166,50,46-55,Research & Development,Manager,15k+,0,0.06208619657429522,Medium
+RM184,50,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.03362352649230154,Low
+RM234,50,46-55,Sales,Manager,15k+,0,0.03330850216711598,Low
+RM280,50,46-55,Research & Development,Research Director,15k+,0,0.014480984251221036,Low
+RM368,50,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.05928846658622986,Medium
+RM426,50,46-55,Research & Development,Manager,15k+,0,0.0873888578587025,Medium
+RM478,50,46-55,Human Resources,Manager,15k+,0,0.04376325200272621,Medium
+RM524,50,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.1313969669381137,High
+RM529,50,46-55,Sales,Sales Executive,5k-10k,1,0.45624220135070226,High
+RM540,50,46-55,Sales,Sales Representative,Upto 5k,0,0.04208700088042501,Medium
+RM589,50,46-55,Research & Development,Research Director,15k+,0,0.019663548448193572,Low
+RM654,50,46-55,Research & Development,Manager,15k+,0,0.05019828784532715,Medium
+RM715,50,46-55,Research & Development,Research Director,15k+,0,0.013265551215087483,Low
+RM722,50,46-55,Research & Development,Manufacturing Director,10k-15k,0,0.03889304589915087,Low
+RM743,50,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.09332463798620262,Medium
+RM752,50,46-55,Sales,Sales Executive,5k-10k,0,0.05108889034490664,Medium
+RM767,50,46-55,Research & Development,Research Director,15k+,0,0.0926582486240031,Medium
+RM802,50,46-55,Sales,Sales Executive,Upto 5k,1,0.56990131454714,High
+RM868,50,46-55,Research & Development,Manager,15k+,0,0.020958853784575772,Low
+RM946,50,46-55,Research & Development,Research Director,15k+,0,0.07288466573062226,Medium
+RM1087,50,46-55,Research & Development,Research Director,10k-15k,0,0.171110607065037,High
+RM1127,50,46-55,Sales,Manager,15k+,0,0.04117719509166929,Medium
+RM1139,50,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.04032918485212585,Medium
+RM1178,50,46-55,Research & Development,Research Director,10k-15k,0,0.052527921568827435,Medium
+RM1453,50,46-55,Sales,Sales Executive,5k-10k,1,0.371429386746415,High
+RM1462,50,46-55,Sales,Sales Executive,10k-15k,1,0.829727083577745,High
+RM1462,50,46-55,Sales,Sales Executive,10k-15k,1,0.829727083577745,High
+RM088,51,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.03171428142603682,Low
+RM092,51,46-55,Sales,Sales Executive,5k-10k,0,0.1831791685194492,High
+RM111,51,46-55,Research & Development,Healthcare Representative,5k-10k,0,0.06765065025787555,Medium
+RM124,51,46-55,Research & Development,Research Director,15k+,0,0.04162014565362839,Medium
+RM137,51,46-55,Research & Development,Manufacturing Director,10k-15k,1,0.5399885621635226,High
+RM157,51,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.03150314922757112,Low
+RM190,51,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.020314088493871618,Low
+RM214,51,46-55,Research & Development,Research Director,10k-15k,0,0.0762166730496639,Medium
+RM259,51,46-55,Research & Development,Research Scientist,Upto 5k,0,0.09452091742468183,Medium
+RM300,51,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.026660781372523288,Low
+RM377,51,46-55,Sales,Sales Executive,Upto 5k,0,0.04389886819156489,Medium
+RM617,51,46-55,Sales,Manager,15k+,0,0.01632183685828307,Low
+RM780,51,46-55,Research & Development,Research Scientist,Upto 5k,1,0.7119120672977816,High
+RM919,51,46-55,Sales,Manager,15k+,0,0.07437866376875864,Medium
+RM931,51,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.06977804500587001,Medium
+RM963,51,46-55,Human Resources,Manager,10k-15k,0,0.017379383575177834,Low
+RM972,51,46-55,Research & Development,Manufacturing Director,10k-15k,0,0.026527057485745784,Low
+RM988,51,46-55,Sales,Sales Executive,10k-15k,0,0.0905817530367881,Medium
+RM1276,51,46-55,Research & Development,Manager,10k-15k,0,0.02722055825474796,Low
+RM191,52,46-55,Research & Development,Manager,15k+,0,0.07272184239261416,Medium
+RM231,52,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.08812028436809317,Medium
+RM238,52,46-55,Sales,Manager,15k+,0,0.12172448058285613,Medium
+RM318,52,46-55,Research & Development,Research Scientist,Upto 5k,1,0.312858690382201,High
+RM407,52,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.038018167563813175,Low
+RM409,52,46-55,Research & Development,Manager,15k+,0,0.03230316773580791,Low
+RM469,52,46-55,Research & Development,Research Scientist,5k-10k,0,0.038159897648951356,Low
+RM562,52,46-55,Sales,Manager,15k+,0,0.09470716656239597,Medium
+RM571,52,46-55,Research & Development,Research Scientist,Upto 5k,0,0.03222037767283003,Low
+RM588,52,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.04147894892938439,Medium
+RM628,52,46-55,Research & Development,Manufacturing Director,10k-15k,0,0.022090812990250668,Low
+RM700,52,46-55,Research & Development,Manager,15k+,0,0.0211376242514228,Low
+RM750,52,46-55,Sales,Manager,15k+,1,0.6753487691918193,High
+RM807,52,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.028478608212912194,Low
+RM948,52,46-55,Sales,Sales Executive,5k-10k,1,0.591100100730708,High
+RM995,52,46-55,Research & Development,Manufacturing Director,10k-15k,0,0.03598221011967106,Low
+RM1001,52,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.174834131124431,High
+RM1435,52,46-55,Sales,Sales Representative,Upto 5k,0,0.08819129064729639,Medium
+RM019,53,46-55,Sales,Manager,15k+,0,0.05634905274891594,Medium
+RM026,53,46-55,Research & Development,Manager,15k+,0,0.02818655519983815,Low
+RM153,53,46-55,Sales,Sales Representative,Upto 5k,0,0.09158517222935082,Medium
+RM185,53,46-55,Research & Development,Manufacturing Director,Upto 5k,0,0.036619713286638766,Low
+RM281,53,46-55,Research & Development,Research Director,15k+,0,0.03402032735078533,Low
+RM503,53,46-55,Sales,Sales Executive,5k-10k,0,0.06806652870402982,Medium
+RM535,53,46-55,Research & Development,Research Director,10k-15k,0,0.020952153096726902,Low
+RM557,53,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.06763003819121155,Medium
+RM625,53,46-55,Sales,Sales Executive,10k-15k,0,0.1282827082691534,High
+RM647,53,46-55,Sales,Sales Executive,10k-15k,0,0.05506598189809614,Medium
+RM650,53,46-55,Research & Development,Research Director,10k-15k,0,0.05925702533365103,Medium
+RM702,53,46-55,Sales,Manager,10k-15k,0,0.07039040259628852,Medium
+RM761,53,46-55,Sales,Sales Executive,5k-10k,0,0.05026102223799671,Medium
+RM859,53,46-55,Research & Development,Manager,15k+,0,0.015218870347556647,Low
+RM1044,53,46-55,Research & Development,Research Director,15k+,0,0.02711389270124073,Low
+RM1112,53,46-55,Research & Development,Manufacturing Director,10k-15k,1,0.5617124715377096,High
+RM1204,53,46-55,Research & Development,Healthcare Representative,5k-10k,0,0.04870186157494747,Medium
+RM1269,53,46-55,Research & Development,Manufacturing Director,10k-15k,0,0.05966872698595435,Medium
+RM1397,53,46-55,Sales,Sales Executive,10k-15k,1,0.7849453508695312,High
+RM096,54,46-55,Research & Development,Research Director,10k-15k,0,0.026187589280042705,Low
+RM113,54,46-55,Human Resources,Manager,15k+,0,0.08981061440296333,Medium
+RM220,54,46-55,Sales,Sales Executive,5k-10k,0,0.04744355785864325,Medium
+RM333,54,46-55,Research & Development,Research Scientist,Upto 5k,0,0.05707880885956913,Medium
+RM393,54,46-55,Research & Development,Research Director,15k+,0,0.0216452406026217,Low
+RM432,54,46-55,Research & Development,Laboratory Technician,Upto 5k,0,0.09014115555974175,Medium
+RM511,54,46-55,Human Resources,Human Resources,10k-15k,0,0.052020192517954866,Medium
+RM576,54,46-55,Research & Development,Manufacturing Director,5k-10k,0,0.04957272124400483,Medium
+RM729,54,46-55,Research & Development,Manufacturing Director,10k-15k,0,0.043773398953519144,Medium
+RM772,54,46-55,Sales,Sales Executive,10k-15k,0,0.08714732733539504,Medium
+RM891,54,46-55,Research & Development,Manufacturing Director,10k-15k,0,0.050359958375725516,Medium
+RM895,54,46-55,Research & Development,Research Director,15k+,0,0.028879507326256944,Low
+RM1009,54,46-55,Research & Development,Research Director,15k+,0,0.05509211969249854,Medium
+RM1077,54,46-55,Research & Development,Manager,15k+,0,0.01228568295114127,Low
+RM1185,54,46-55,Research & Development,Manager,15k+,0,0.04567880678404244,Medium
+RM1306,54,46-55,Research & Development,Research Scientist,5k-10k,0,0.04273381436288368,Medium
+RM1398,54,46-55,Research & Development,Research Scientist,Upto 5k,0,0.029192921930185283,Low
+RM1407,54,46-55,Research & Development,Manufacturing Director,Upto 5k,0,0.0919296320568632,Medium
+RM066,55,46-55,Research & Development,Manager,10k-15k,0,0.022645501181854176,Low
+RM083,55,46-55,Sales,Sales Executive,10k-15k,0,0.020395318278265503,Low
+RM188,55,46-55,Research & Development,Research Director,15k+,0,0.03540173743767618,Low
+RM271,55,46-55,Research & Development,Manager,15k+,0,0.08125860154897081,Medium
+RM284,55,46-55,Research & Development,Laboratory Technician,5k-10k,0,0.07818417555535713,Medium
+RM380,55,46-55,Research & Development,Manager,15k+,0,0.02069724572846514,Low
+RM446,55,46-55,Sales,Manager,15k+,0,0.082941302397484,Medium
+RM569,55,46-55,Research & Development,Manager,15k+,1,0.4505072821166688,High
+RM609,55,46-55,Sales,Sales Executive,5k-10k,1,0.4837767264898629,High
+RM746,55,46-55,Research & Development,Healthcare Representative,5k-10k,0,0.07108546580819514,Medium
+RM775,55,46-55,Research & Development,Manager,15k+,0,0.05777042361842822,Medium
+RM788,55,46-55,Research & Development,Manufacturing Director,10k-15k,0,0.009365887523618825,Low
+RM915,55,46-55,Research & Development,Healthcare Representative,10k-15k,0,0.13150171282177842,High
+RM956,55,46-55,Research & Development,Manager,15k+,0,0.050196970781562704,Medium
+RM976,55,46-55,Sales,Sales Executive,10k-15k,1,0.6735424788447552,High
+RM1011,55,46-55,Research & Development,Research Director,10k-15k,0,0.027409383786328713,Low
+RM1066,55,46-55,Research & Development,Healthcare Representative,Upto 5k,0,0.07172131571700319,Medium
+RM1117,55,46-55,Sales,Manager,15k+,0,0.0904202033750253,Medium
+RM1208,55,46-55,Research & Development,Research Scientist,Upto 5k,0,0.10511334867405436,Medium
+RM1265,55,46-55,Research & Development,Research Director,15k+,0,0.06442303910221166,Medium
+RM1337,55,46-55,Research & Development,Research Scientist,Upto 5k,0,0.10510482568197328,Medium
+RM1402,55,46-55,Human Resources,Manager,15k+,0,0.07737948973035351,Medium
+RM086,56,55+,Research & Development,Manufacturing Director,5k-10k,0,0.035372082830325835,Low
+RM123,56,55+,Research & Development,Research Scientist,Upto 5k,1,0.5931479248135527,High
+RM176,56,55+,Research & Development,Research Scientist,Upto 5k,0,0.16512199929201696,High
+RM402,56,55+,Sales,Sales Executive,10k-15k,0,0.1198577999009376,Medium
+RM553,56,55+,Research & Development,Healthcare Representative,10k-15k,0,0.021813668768234776,Low
+RM773,56,55+,Research & Development,Research Scientist,Upto 5k,0,0.0758742938885478,Medium
+RM852,56,55+,Research & Development,Manager,15k+,0,0.09858340853287928,Medium
+RM957,56,55+,Human Resources,Manager,15k+,0,0.04878198827527906,Medium
+RM977,56,55+,Research & Development,Manufacturing Director,10k-15k,0,0.10431939032737433,Medium
+RM1024,56,55+,Research & Development,Research Scientist,Upto 5k,0,0.11479120432372046,Medium
+RM1355,56,55+,Research & Development,Laboratory Technician,Upto 5k,1,0.5088656667426925,High
+RM1372,56,55+,Sales,Sales Executive,5k-10k,0,0.022814185646443635,Low
+RM1442,56,55+,Research & Development,Healthcare Representative,5k-10k,0,0.016612019319258903,Low
+RM1445,56,55+,Research & Development,Laboratory Technician,Upto 5k,1,0.6899334684691426,High
+RM164,57,55+,Research & Development,Healthcare Representative,5k-10k,0,0.021969725076702237,Low
+RM361,57,55+,Research & Development,Healthcare Representative,5k-10k,0,0.03248001032229646,Low
+RM425,57,55+,Sales,Manager,10k-15k,0,0.07854863251587652,Medium
+RM1054,57,55+,Research & Development,Research Scientist,Upto 5k,0,0.04397843188056812,Medium
+RM099,58,55+,Sales,Sales Executive,10k-15k,0,0.09368075574642379,Medium
+RM127,58,55+,Research & Development,Healthcare Representative,10k-15k,1,0.7169092901862356,High
+RM158,58,55+,Research & Development,Research Scientist,Upto 5k,0,0.10644864360830635,Medium
+RM309,58,55+,Research & Development,Healthcare Representative,5k-10k,0,0.04117586564287565,Medium
+RM596,58,55+,Research & Development,Research Director,15k+,1,0.6100385309725734,High
+RM661,58,55+,Research & Development,Laboratory Technician,Upto 5k,1,0.7659256164828036,High
+RM675,58,55+,Research & Development,Healthcare Representative,10k-15k,0,0.05034516377235342,Medium
+RM701,58,55+,Research & Development,Research Scientist,Upto 5k,1,0.6719674256920598,High
+RM939,58,55+,Research & Development,Research Scientist,Upto 5k,0,0.11553415384862573,Medium
+RM967,58,55+,Research & Development,Manufacturing Director,10k-15k,1,0.5208949630972938,High
+RM1010,58,55+,Research & Development,Research Director,15k+,0,0.037515011765136295,Low
+RM1302,58,55+,Sales,Manager,15k+,0,0.04977794813401883,Medium
+RM1311,58,55+,Research & Development,Research Director,15k+,0,0.08853247660495463,Medium
+RM1375,58,55+,Sales,Manager,15k+,0,0.11210397208603372,Medium
+RM007,59,55+,Research & Development,Laboratory Technician,Upto 5k,0,0.1459499737699063,High
+RM064,59,55+,Sales,Sales Executive,5k-10k,0,0.14076891328303245,High
+RM071,59,55+,Sales,Sales Executive,5k-10k,0,0.11047787054709993,Medium
+RM106,59,55+,Human Resources,Manager,15k+,0,0.030842752157654717,Low
+RM226,59,55+,Research & Development,Research Scientist,Upto 5k,0,0.10287240789386258,Medium
+RM233,59,55+,Human Resources,Human Resources,Upto 5k,0,0.144467052546829,High
+RM744,59,55+,Research & Development,Manufacturing Director,10k-15k,0,0.0534014756709068,Medium
+RM759,59,55+,Sales,Manager,10k-15k,0,0.04239105239246774,Medium
+RM898,59,55+,Sales,Sales Executive,5k-10k,0,0.12853554703401604,High
+RM920,59,55+,Research & Development,Manufacturing Director,10k-15k,0,0.06213350954867165,Medium
+RM412,60,55+,Research & Development,Manager,15k+,0,0.07221736035350929,Medium
+RM428,60,55+,Sales,Sales Executive,10k-15k,0,0.16260792381351968,High
+RM537,60,55+,Sales,Sales Executive,5k-10k,0,0.10582445653206535,Medium
+RM880,60,55+,Sales,Sales Executive,5k-10k,0,0.08219579706002947,Medium
+RM1210,60,55+,Research & Development,Healthcare Representative,10k-15k,0,0.029099112423191263,Low

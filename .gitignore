@@ -1,0 +1,12 @@
+data/*.csv
+data/*.xlsx
+output/*.pkl
+*.db
+__pycache__/
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+*.pyc

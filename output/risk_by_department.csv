@@ -1,0 +1,4 @@
+Department,n,attrition_count,mean_leave_probability,attrition_rate_pct
+Human Resources,63,12,0.18990001904620926,19.05
+Research & Development,967,133,0.1456195454156579,13.75
+Sales,450,93,0.19028577997969728,20.67
